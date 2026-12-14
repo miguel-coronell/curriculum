@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="../img/favicon.svg?v=10">
+    <link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png?v=10">
+    <link rel="icon" type="image/png" sizes="192x192" href="../img/favicon-192.png?v=10">
+    <link rel="shortcut icon" href="../img/favicon.ico?v=10">
+    <link rel="apple-touch-icon" sizes="180x180" href="../img/apple-touch-icon.png?v=10">
+    <meta name="theme-color" content="#0A1A2F">
+    <title>Recepción y Despacho | Miguel Carrasquilla - Especialista en Logística</title>
+    <meta name="description" content="Servicio de Recepción y Despacho: coordinación de ingresos y expediciones, auditoría de remitos y cumplimiento OTIF, por Miguel Carrasquilla, Especialista en Logística.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../style.css?v=10">
+    <link rel="stylesheet" href="../theme-logistica.css?v=10">
+</head>
+<body>
+
+    <!-- PRELOADER -->
+    <div class="preloader" id="preloader" role="status" aria-label="Cargando">
+        <div class="preloader-inner">
+            <div class="pl-scene" aria-hidden="true">
+                <i class="fas fa-boxes-stacked pl-pile"></i>
+                <i class="fas fa-truck-fast pl-truck"></i>
+                <i class="fas fa-warehouse pl-wh"></i>
+                <div class="pl-road"></div>
+            </div>
+            <div class="preloader-logo">
+                <span class="logo-bold">MIGUEL</span>CARRASQUILLA
+            </div>
+            <p class="pl-status" id="plStatus">Recibiendo mercancía…</p>
+            <div class="preloader-bar">
+                <div class="preloader-bar-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+    <a href="https://wa.me/5492613863563" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp" title="Escribime por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <div class="menu-overlay" id="menuOverlay"></div>
+
+    <header class="main-header" id="header">
+        <nav class="nav-container">
+            <a href="../index.html" class="logo">
+                <span class="logo-bold">MIGUEL</span>CARRASQUILLA
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html#perfil" class="nav-item">Perfil</a></li>
+                <li><a href="../index.html#experiencia" class="nav-item">Experiencia</a></li>
+                <li><a href="../index.html#educacion" class="nav-item">Educación</a></li>
+                <li><a href="../index.html#habilidades" class="nav-item">Habilidades</a></li>
+                <li><a href="../index.html#contacto" class="nav-item btn-contact-nav">Contacto</a></li>
+                <li><a href="../index.html#servicios" class="nav-item active">Servicios</a></li>
+                <li><a href="../index.html#proyectos" class="nav-item">Proyectos</a></li>
+                <li><a href="../index.html#faq" class="nav-item">FAQ</a></li>
+            </ul>
+
+            <div class="header-actions">
+                <a id="btnDownload" class="btn-icon" title="Descargar PDF" href="https://drive.google.com/file/d/1J8k61wFWPwIf0eq4s4J7rJ_8GBw2aodY/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+                    <i class="fas fa-file-pdf"></i>
+                </a>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="content-wrapper">
+
+        <!-- MIGAS DE PAN -->
+        <div class="breadcrumb-bar">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="../index.html#perfil">Inicio</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <a href="../index.html#servicios">Servicios</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <span class="breadcrumb-current">Recepción y Despacho</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- HERO DEL SERVICIO -->
+        <section class="service-hero-detail">
+            <div class="container">
+                <div class="service-hero-inner" data-aos="fade-up">
+                    <div class="service-hero-icon">
+                        <i class="fas fa-truck-ramp-box"></i>
+                    </div>
+                    <div class="service-hero-text">
+                        <span class="section-subtitle">Servicio Profesional</span>
+                        <h1 class="section-title">Recepción y Despacho</h1>
+                    </div>
+                </div>
+
+                <p class="service-hero-description" data-aos="fade-up">
+                    Optimizo el flujo completo de entrada y salida de mercadería, desde la recepción del camión hasta
+                    la expedición final del pedido. Coordino la logística de recepción, superviso la auditoría de
+                    remitos y documentación de respaldo, y trabajo con foco en el cumplimiento de los tiempos de
+                    entrega comprometidos (OTIF), para que cada movimiento de mercadería quede correctamente
+                    registrado y a tiempo.
+                </p>
+
+                <div class="service-hero-cta" data-aos="fade-up">
+                    <a href="../index.html#contacto" class="btn-primary">
+                        <i class="fas fa-envelope"></i> Contactar ahora
+                    </a>
+                    <a href="../index.html#servicios" class="btn-secondary">
+                        <i class="fas fa-arrow-left"></i> Volver a Servicios
+                    </a>
+                </div>
+
+                <div class="service-mini-stats" data-aos="fade-up">
+                    <div class="service-mini-stat">
+                        <span class="stat-number">+2</span>
+                        <span class="stat-label">Años coordinando recepción y despacho</span>
+                    </div>
+                    <div class="service-mini-stat">
+                        <span class="stat-number">OTIF</span>
+                        <span class="stat-label">Enfoque en entregas a tiempo y completas</span>
+                    </div>
+                    <div class="service-mini-stat">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Auditoría de remitos y documentación</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUÉ INCLUYE -->
+        <section class="service-block">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Alcance</span>
+                    <h2 class="section-title">¿Qué incluye este servicio?</h2>
+                    <div class="underline-accent"></div>
+                    <p class="section-intro-text">
+                        Control de punta a punta sobre cada ingreso y cada salida de mercadería.
+                    </p>
+                </div>
+
+                <div class="edu-grid">
+                    <div class="edu-card" data-aos="fade-up">
+                        <div class="edu-icon-box"><i class="fas fa-truck-loading"></i></div>
+                        <div>
+                            <h3 class="edu-degree">Coordinación de recepción</h3>
+                            <p class="feature-text">Planificación de turnos de descarga, asignación de andenes y organización del personal para recibir la mercadería sin demoras ni cuellos de botella.</p>
+                        </div>
+                    </div>
+
+                    <div class="edu-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="edu-icon-box"><i class="fas fa-file-circle-check"></i></div>
+                        <div>
+                            <h3 class="edu-degree">Auditoría de remitos y documentación</h3>
+                            <p class="feature-text">Verificación de que lo físicamente recibido o despachado coincida con lo facturado o remitido, detectando faltantes, sobrantes o daños en el momento.</p>
+                        </div>
+                    </div>
+
+                    <div class="edu-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="edu-icon-box"><i class="fas fa-boxes-packing"></i></div>
+                        <div>
+                            <h3 class="edu-degree">Preparación de pedidos (picking y packing)</h3>
+                            <p class="feature-text">Organización del armado de pedidos según prioridad y ruta de entrega, minimizando errores de picking y tiempos muertos en el armado.</p>
+                        </div>
+                    </div>
+
+                    <div class="edu-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="edu-icon-box"><i class="fas fa-route"></i></div>
+                        <div>
+                            <h3 class="edu-degree">Coordinación con transporte</h3>
+                            <p class="feature-text">Enlace directo con transportistas y choferes para asegurar el cumplimiento de los horarios de carga y descarga acordados.</p>
+                        </div>
+                    </div>
+
+                    <div class="edu-card" data-aos="fade-up" data-aos-delay="400">
+                        <div class="edu-icon-box"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <h3 class="edu-degree">Cumplimiento OTIF</h3>
+                            <p class="feature-text">Seguimiento del indicador de entregas a tiempo y completas (On Time In Full), identificando causas de incumplimiento y aplicando acciones correctivas.</p>
+                        </div>
+                    </div>
+
+                    <div class="edu-card" data-aos="fade-up" data-aos-delay="500">
+                        <div class="edu-icon-box"><i class="fas fa-triangle-exclamation"></i></div>
+                        <div>
+                            <h3 class="edu-degree">Gestión de novedades y reclamos</h3>
+                            <p class="feature-text">Registro y resolución de incidencias de recepción o despacho (roturas, faltantes, devoluciones), con trazabilidad completa del caso.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CÓMO TRABAJO -->
+        <section class="service-block">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Metodología</span>
+                    <h2 class="section-title">Cómo trabajo</h2>
+                    <div class="underline-accent"></div>
+                    <p class="section-intro-text">
+                        Un proceso ordenado en cuatro etapas, desde el diagnóstico hasta la mejora continua del flujo.
+                    </p>
+                </div>
+
+                <div class="timeline-container">
+                    <div class="exp-card-wrapper" data-aos="fade-up">
+                        <div class="exp-card-sidebar">
+                            <div class="company-logo-circle">01</div>
+                            <div class="timeline-connector"></div>
+                        </div>
+                        <div class="exp-card-content">
+                            <div class="exp-card-header">
+                                <div class="job-meta">
+                                    <h3 class="job-title">Relevamiento del flujo actual</h3>
+                                    <span class="company-name">Diagnóstico de recepción, despacho y tiempos</span>
+                                </div>
+                            </div>
+                            <div class="job-description">
+                                <p>Analizo cómo se reciben y despachan los pedidos hoy: tiempos de espera, demoras en andenes, errores de picking y puntos donde se pierde tiempo o mercadería.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="exp-card-wrapper" data-aos="fade-up" data-aos-delay="100">
+                        <div class="exp-card-sidebar">
+                            <div class="company-logo-circle">02</div>
+                            <div class="timeline-connector"></div>
+                        </div>
+                        <div class="exp-card-content">
+                            <div class="exp-card-header">
+                                <div class="job-meta">
+                                    <h3 class="job-title">Diseño del flujo de trabajo</h3>
+                                    <span class="company-name">Turnos, andenes, checklists y responsables</span>
+                                </div>
+                            </div>
+                            <div class="job-description">
+                                <p>Defino un esquema claro de turnos de carga y descarga, checklists de auditoría de remitos y responsables por etapa, adaptado al volumen diario de tu operación.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="exp-card-wrapper" data-aos="fade-up" data-aos-delay="200">
+                        <div class="exp-card-sidebar">
+                            <div class="company-logo-circle">03</div>
+                            <div class="timeline-connector"></div>
+                        </div>
+                        <div class="exp-card-content">
+                            <div class="exp-card-header">
+                                <div class="job-meta">
+                                    <h3 class="job-title">Implementación y capacitación</h3>
+                                    <span class="company-name">Puesta en marcha con el equipo de andén</span>
+                                </div>
+                            </div>
+                            <div class="job-description">
+                                <p>Capacito al equipo en el nuevo flujo de recepción y despacho, incluyendo el uso correcto de la documentación y los criterios de auditoría de mercadería.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="exp-card-wrapper" data-aos="fade-up" data-aos-delay="300">
+                        <div class="exp-card-sidebar">
+                            <div class="company-logo-circle">04</div>
+                        </div>
+                        <div class="exp-card-content">
+                            <div class="exp-card-header">
+                                <div class="job-meta">
+                                    <h3 class="job-title">Seguimiento OTIF y mejora continua</h3>
+                                    <span class="company-name">Medición de cumplimiento y ajustes</span>
+                                </div>
+                            </div>
+                            <div class="job-description">
+                                <p>Hago seguimiento del indicador OTIF y de los tiempos de andén de forma continua, ajustando turnos y procesos para sostener la mejora en el tiempo.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BENEFICIOS -->
+        <section class="service-block">
+            <div class="container">
+                <div class="section-header-group text-center">
+                    <span class="section-subtitle">Resultados</span>
+                    <h2 class="section-title">Beneficios para tu empresa</h2>
+                    <div class="underline-accent center"></div>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card" data-aos="fade-up">
+                        <div class="service-icon"><i class="fas fa-stopwatch"></i></div>
+                        <h3>Menos tiempo de espera</h3>
+                        <p>Turnos y andenes coordinados reducen los tiempos muertos de camiones y personal, agilizando toda la operación diaria.</p>
+                    </div>
+
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="service-icon"><i class="fas fa-thumbs-up"></i></div>
+                        <h3>Más entregas a tiempo</h3>
+                        <p>El seguimiento constante del indicador OTIF se traduce en clientes más conformes y menos reclamos por demoras.</p>
+                    </div>
+
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="service-icon"><i class="fas fa-shield-halved"></i></div>
+                        <h3>Menos discrepancias</h3>
+                        <p>La auditoría sistemática de remitos evita que faltantes, sobrantes o daños pasen desapercibidos y generen conflictos después.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HERRAMIENTAS Y METODOLOGÍAS -->
+        <section class="service-block">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Herramientas</span>
+                    <h2 class="section-title">Metodologías y herramientas que aplico</h2>
+                    <div class="underline-accent"></div>
+                </div>
+
+                <div class="exp-tags" data-aos="fade-up" style="gap: 12px;">
+                    <span class="tag-pill">OTIF</span>
+                    <span class="tag-pill">Auditoría de Remitos</span>
+                    <span class="tag-pill">Picking y Packing</span>
+                    <span class="tag-pill">Planificación de Andenes</span>
+                    <span class="tag-pill">Excel Avanzado</span>
+                    <span class="tag-pill">WMS</span>
+                    <span class="tag-pill">Gestión de Devoluciones</span>
+                    <span class="tag-pill">Coordinación con Transporte</span>
+                    <span class="tag-pill">Checklists de Calidad</span>
+                    <span class="tag-pill">KPIs de Despacho</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA FINAL -->
+        <section class="service-block">
+            <div class="container">
+                <div class="cta-banner" data-aos="fade-up">
+                    <div class="cta-banner-text">
+                        <h3>¿Necesitás agilizar tus recepciones y despachos?</h3>
+                        <p>Conversemos sobre cómo está tu flujo hoy y cómo puedo ayudarte a ordenarlo.</p>
+                    </div>
+                    <a href="../index.html#contacto" class="btn-primary">
+                        <i class="fas fa-envelope"></i> Escribime ahora
+                    </a>
+                </div>
+
+                <div class="other-services-nav">
+                    <a href="gestion-inventarios.html" class="other-service-link">
+                        <i class="fas fa-arrow-left"></i> Gestión de Inventarios
+                    </a>
+                    <a href="../index.html#servicios" class="other-service-link next">
+                        Gestión de Bodegas <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-top-accent"></div>
+        <div class="container footer-grid">
+            <div class="footer-column brand-col">
+                <div class="logo">
+                    <span class="logo-bold">MIGUEL</span>CARRASQUILLA
+                </div>
+                <p class="footer-bio">
+                    Especialista en optimización de procesos logísticos y gestión de depósitos de alta densidad. Soluciones eficientes y orientadas a datos para la cadena de suministro.
+                </p>
+                <div class="footer-socials">
+                    <a href="#" class="social-icon social-linkedin" title="LinkedIn" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://wa.me/5492613863563" class="social-icon social-whatsapp" title="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+                    <a href="mailto:miguelcarrasquillac@gmail.com" class="social-icon social-email" title="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column links-col">
+                <h4 class="footer-title">Navegación</h4>
+                <ul class="footer-links">
+                    <li><a href="../index.html#perfil"><i class="fas fa-chevron-right"></i> Perfil</a></li>
+                    <li><a href="../index.html#experiencia"><i class="fas fa-chevron-right"></i> Experiencia</a></li>
+                    <li><a href="../index.html#educacion"><i class="fas fa-chevron-right"></i> Educación</a></li>
+                    <li><a href="../index.html#habilidades"><i class="fas fa-chevron-right"></i> Habilidades</a></li>
+                    <li><a href="../index.html#servicios"><i class="fas fa-chevron-right"></i> Servicios</a></li>
+                    <li><a href="../index.html#proyectos"><i class="fas fa-chevron-right"></i> Proyectos</a></li>
+                    <li><a href="../index.html#faq"><i class="fas fa-chevron-right"></i> FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column contact-col">
+                <h4 class="footer-title">Contacto</h4>
+                <ul class="footer-contact-list">
+                    <li><a href="mailto:miguelcarrasquillac@gmail.com"><i class="fas fa-envelope"></i> miguelcarrasquillac@gmail.com</a></li>
+                    <li><a href="tel:+5492613863563"><i class="fas fa-phone"></i> +54 261 386 3563</a></li>
+                    <li><a href="../index.html#contacto"><i class="fas fa-paper-plane"></i> Enviar mensaje</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column status-col">
+                <h4 class="footer-title">Disponibilidad</h4>
+                <div class="status-indicator">
+                    <span class="status-dot"></span>
+                    <span>Disponible para proyectos 2026</span>
+                </div>
+                <p class="footer-location"><i class="fas fa-map-marker-alt"></i> Mendoza, Argentina</p>
+                <a class="btn-footer-download" id="btnDownloadFooter" href="https://drive.google.com/file/d/1J8k61wFWPwIf0eq4s4J7rJ_8GBw2aodY/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+                    <i class="fas fa-file-pdf"></i> Versión Offline
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container bottom-flex">
+                <p>© <span id="footerYear">2026</span> Miguel Carrasquilla. Todos los derechos reservados.</p>
+                <div class="designer-tag">
+                    Diseñado con <i class="fas fa-heart"></i> estilo <strong>Nómina AR</strong>
+                </div>
+                <div class="footer-scroll-top">
+                    <button type="button" class="scroll-btn" id="scrollTopBtn" aria-label="Volver arriba" title="Volver arriba">
+                        <i class="fas fa-chevron-up"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <aside class="mobile-sidebar" id="mobileSidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <span class="logo-bold">MIGUEL</span>CARRASQUILLA 
+            </div>
+            <button class="close-sidebar" id="closeSidebar">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="sidebar-content">
+            <ul class="sidebar-nav">
+                <li><a href="../index.html#perfil" class="sidebar-link"><i class="fas fa-user"></i> Perfil</a></li>
+                <li><a href="../index.html#experiencia" class="sidebar-link"><i class="fas fa-briefcase"></i> Experiencia</a></li>
+                <li><a href="../index.html#educacion" class="sidebar-link"><i class="fas fa-graduation-cap"></i> Educación</a></li>
+                <li><a href="../index.html#habilidades" class="sidebar-link"><i class="fas fa-tools"></i> Habilidades</a></li>
+                <li><a href="../index.html#contacto" class="sidebar-link"><i class="fas fa-envelope"></i> Contacto</a></li>
+                <li><a href="../index.html#servicios" class="sidebar-link"><i class="fas fa-handshake-angle"></i> Servicios</a></li>
+                <li><a href="../index.html#proyectos" class="sidebar-link"><i class="fas fa-laptop-code"></i> Proyectos</a></li>
+                <li><a href="../index.html#faq" class="sidebar-link"><i class="fas fa-question-circle"></i> FAQ</a></li>
+            </ul>
+            <div class="sidebar-footer">
+                <a class="btn-primary full-width" id="btnDownloadMobile" href="https://drive.google.com/file/d/1J8k61wFWPwIf0eq4s4J7rJ_8GBw2aodY/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+                    <i class="fas fa-file-pdf"></i> Descargar CV
+                </a>
+            </div>
+        </div>
+    </aside>
+
+<script src="../script.js" defer></script>
+</body>
+</html>

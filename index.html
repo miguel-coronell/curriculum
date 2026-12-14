@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg?v=10">
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png?v=10">
+    <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png?v=10">
+    <link rel="shortcut icon" href="img/favicon.ico?v=10">
+    <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png?v=10">
+    <meta name="theme-color" content="#0A1A2F">
+    <title>Miguel Carrasquilla | CV Interactivo - Logística & Operaciones</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css?v=10">
+    <link rel="stylesheet" href="theme-logistica.css?v=10">
+</head>
+<body>
+
+    <!-- PRELOADER: animación de carga inicial -->
+    <div class="preloader" id="preloader" role="status" aria-label="Cargando">
+        <div class="preloader-inner">
+            <div class="pl-scene" aria-hidden="true">
+                <i class="fas fa-boxes-stacked pl-pile"></i>
+                <i class="fas fa-truck-fast pl-truck"></i>
+                <i class="fas fa-warehouse pl-wh"></i>
+                <div class="pl-road"></div>
+            </div>
+            <div class="preloader-logo">
+                <span class="logo-bold">MIGUEL</span>CARRASQUILLA
+            </div>
+            <p class="pl-status" id="plStatus">Recibiendo mercancía…</p>
+            <div class="preloader-bar">
+                <div class="preloader-bar-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+    <a href="https://wa.me/5492613863563" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp" title="Escribime por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <div class="menu-overlay" id="menuOverlay"></div>
+
+    <header class="main-header" id="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <span class="logo-bold">MIGUEL</span>CARRASQUILLA
+            </div>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#perfil" class="nav-item active">Perfil</a></li>
+                <li><a href="#experiencia" class="nav-item">Experiencia</a></li>
+                <li><a href="#educacion" class="nav-item">Educación</a></li>
+                <li><a href="#habilidades" class="nav-item">Habilidades</a></li>
+                <li><a href="#contacto" class="nav-item btn-contact-nav">Contacto</a></li>
+                <li><a href="#servicios" class="nav-item">Servicios</a></li>
+                <li><a href="#proyectos" class="nav-item">Proyectos</a></li>
+                <li><a href="#faq" class="nav-item">FAQ</a></li>
+            </ul>
+
+            <div class="header-actions">
+                <!-- -
+                <button id="btnPrint" class="btn-icon" title="Imprimir CV">
+                    <i class="fas fa-print"></i>
+                </button>
+            -->
+                <a id="btnDownload" class="btn-icon" title="Descargar PDF" href="https://drive.google.com/file/d/1J8k61wFWPwIf0eq4s4J7rJ_8GBw2aodY/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+                    <i class="fas fa-file-pdf"></i>
+                </a>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="content-wrapper">
+
+        <section class="section-hero" id="perfil">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="badge-status">
+                        <span class="dot"></span> Disponible para nuevos proyectos
+                    </div>
+                    <h1 class="hero-title">
+                        Especialista en <span class="text-gradient">Logística</span> <br>
+                        & Gestión de Operaciones
+                    </h1>
+                    <p class="hero-description">
+                        Profesional enfocado en la optimización de procesos, gestión de almacenes y cadena de suministro. 
+                        Con una sólida base en tecnología aplicada a la logística, busco transformar la eficiencia operativa 
+                        mediante soluciones innovadoras y análisis de datos preciso.
+                    </p>
+                    <p class="hero-description">
+                        Coordiné la operación logística de Directv / Redes Inteligentes en cinco departamentos de Colombia, con entre 120 y 400 despachos mensuales,
+                        auditorías de stock y control de trazabilidad con Oracle Inventory. Además desarrollo mis propias herramientas, como
+                        <strong>Boxly</strong>, la app de control de inventario que uso junto con Oracle, para que el stock sea claro y confiable.
+                    </p>
+                    
+                    <div class="hero-cta-group">
+                        <a href="#contacto" class="btn-primary">
+                            <i class="fas fa-envelope"></i> Contactar ahora
+                        </a>
+                        <a href="#experiencia" class="btn-secondary">
+                            Ver Trayectoria <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="stat-item"><span class="stat-number">+2</span><span class="stat-label">Años de experiencia</span></div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item"><span class="stat-number">5</span><span class="stat-label">Departamentos</span></div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item"><span class="stat-number">120–400</span><span class="stat-label">Despachos / mes</span></div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+    <div class="profile-card-wrapper" data-aos="fade-left">
+        <div class="profile-card-inner">
+            
+            <div class="card-badge-status">
+                <span class="status-dot"></span>
+                <span>Disponible</span>
+            </div>
+
+            <div class="profile-image-container">
+                <div class="image-overlay"></div>
+                <img src="img/foto_cv_miguel.jpeg" alt="Miguel Carrasquilla - Especialista en Logística" id="profileImg">
+            </div>
+
+            <div class="profile-info-block">
+                <span class="info-subtitle">Especialista en Logística</span>
+                <h3 class="info-name">Miguel Carrasquilla</h3>
+                <p class="info-location">
+                    <i class="fas fa-map-marker-alt"></i> Mendoza, Argentina
+                </p>
+                
+                <div class="social-actions-group">
+                    <a href="https://www.linkedin.com/in/miguelcoronell/" class="social-btn linkedin-btn" title="Ver LinkedIn" target="_blank">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="mailto:miguelcarrasquillac@gmail.com" class="social-btn email-btn" title="Enviar Correo">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://wa.me/5492613863563" class="social-btn whatsapp-btn" title="Enviar WhatsApp" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+
+                    <a href="https://github.com/miguel-coronell" class="social-btn github-btn" title="Ver GitHub" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
+
+
+
+
+                </div>
+            </div>
+
+            <div class="card-blob-effect"></div>
+        </div>
+    </div>
+</div>
+
+
+            </div>
+            
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <span>Desliza para ver más</span>
+            </div>
+        </section>
+
+    <section class="section-experience" id="experiencia">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Trayectoria</span>
+                    <h2 class="section-title">Experiencia Profesional</h2>
+                    <div class="underline-accent"></div>
+                    <p class="section-intro-text">
+                        Especialista en la optimización de la cadena de suministro y gestión operativa de depósitos de alta densidad.
+                    </p>
+                </div>
+
+                <div class="timeline-container">
+                    
+                    <div class="exp-card-wrapper" data-aos="fade-up">
+                        <div class="exp-card-sidebar">
+                            <div class="company-logo-circle">
+                                <i class="fas fa-warehouse"></i>
+                            </div>
+                            <div class="timeline-connector"></div>
+                        </div>
+                        <div class="exp-card-content">
+                            <div class="exp-card-header">
+                                <div class="job-meta">
+                                    <h3 class="job-title">Jefe Regional de Almacén e Inventarios</h3>
+                                    <span class="company-name">Directv / Redes Inteligentes S.A.S. — Colombia</span>
+                                </div>
+                                <div class="job-date">
+                                    <span class="badge-date">Sep. 2022 - Ago. 2024</span>
+                                </div>
+                            </div>
+                            
+                            <div class="job-description">
+                                <p>Coordiné operaciones logísticas de almacenamiento e inventarios en cinco departamentos de Colombia, liderando equipos de hasta 20 colaboradores distribuidos en múltiples almacenes.</p>
+                                <ul class="job-highlights">
+                                    <li>
+                                        <i class="fas fa-check-circle"></i>
+                                        <span><strong>Gestión de Inventario:</strong> Alta precisión de stock mediante auditorías y conciliaciones periódicas con Oracle Inventory.</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-check-circle"></i>
+                                        <span><strong>Coordinación Regional:</strong> Operaciones sostenidas en Atlántico, Bolívar, Sucre, Magdalena y Córdoba.</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-check-circle"></i>
+                                        <span><strong>Despachos:</strong> Gestión de entre 120 y 400 despachos mensuales, cumpliendo entregas programadas.</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-check-circle"></i>
+                                        <span><strong>Control y Trazabilidad:</strong> Reducción de incidencias de registro y codificación mediante controles internos y seguimiento documental.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="exp-tags">
+                                <span class="tag-pill">Oracle Inventory</span>
+                                <span class="tag-pill">Supply Chain</span>
+                                <span class="tag-pill">Auditorías</span>
+                                <span class="tag-pill">Liderazgo de Equipos</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="exp-card-wrapper" data-aos="fade-up">
+                        <div class="exp-card-sidebar">
+                            <div class="company-logo-circle">
+                                <i class="fas fa-boxes-stacked"></i>
+                            </div>
+                        </div>
+                        <div class="exp-card-content">
+                            <div class="exp-card-header">
+                                <div class="job-meta">
+                                    <h3 class="job-title">Auxiliar de Bodega</h3>
+                                    <span class="company-name">Amazona Center — Barranquilla, Colombia</span>
+                                </div>
+                                <div class="job-date">
+                                    <span class="badge-date">Jun. 2013 - Oct. 2013</span>
+                                </div>
+                            </div>
+                            
+                            <div class="job-description">
+                                <p>Responsable de la recepción, almacenamiento y control de inventarios, aplicando procedimientos estrictos de organización y verificación.</p>
+                                <ul class="job-highlights">
+                                    <li>
+                                        <i class="fas fa-check-circle"></i>
+                                        <span><strong>Organización:</strong> Almacenamiento estratégico y clasificación de productos para cumplir tiempos de despacho.</span>
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-check-circle"></i>
+                                        <span><strong>Operación de Equipos:</strong> Manejo seguro de montacargas y cargadores hidráulicos.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="exp-tags">
+                                <span class="tag-pill">Recepción</span>
+                                <span class="tag-pill">Montacargas</span>
+                                <span class="tag-pill">Control de Inventarios</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <section class="section-education" id="educacion">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Formación</span>
+                    <h2 class="section-title">Educación & Certificaciones</h2>
+                    <div class="underline-accent"></div>
+                </div>
+
+                <div class="edu-grid">
+                    <div class="edu-card" data-aos="fade-up">
+                        <div class="edu-icon-box">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="edu-info">
+                            <h3 class="edu-degree">Licenciatura en Logística (En Curso)</h3>
+                            <p class="edu-institution">Universidad Nacional de Cuyo — Fac. de Cs. Económicas</p>
+                            <span class="edu-year">2024 - Actualidad</span>
+                        </div>
+                    </div>
+
+                    <div class="edu-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="edu-icon-box">
+                            <i class="fas fa-anchor"></i>
+                        </div>
+                        <div class="edu-info">
+                            <h3 class="edu-degree">Tecnólogo en Gestión Naviera y Portuaria</h3>
+                            <p class="edu-institution">Unitecnar — Barranquilla, Colombia</p>
+                            <span class="edu-year">2011 - 2015 · Título obtenido</span>
+                        </div>
+                    </div>
+
+                    <div class="edu-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="edu-icon-box">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <div class="edu-info">
+                            <h3 class="edu-degree">Diplomado en Planificación y Gestión Portuaria</h3>
+                            <p class="edu-institution">Planificación estratégica de operaciones portuarias</p>
+                            <span class="edu-year">Título obtenido</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-skills" id="habilidades">
+            <div class="container">
+                <div class="section-header-group text-center">
+                    <span class="section-subtitle">Competencias</span>
+                    <h2 class="section-title">Habilidades Técnicas</h2>
+                    <div class="underline-accent center"></div>
+                </div>
+
+                <div class="skills-wrapper">
+                    <div class="skill-category-card">
+                        <div class="skill-category-header">
+                            <i class="fas fa-dolly"></i>
+                            <h3>Operaciones & Logística</h3>
+                        </div>
+                        <div class="skills-items-grid">
+                            <div class="skill-item">
+                                <span class="skill-name">Gestión de Inventarios</span>
+                                <div class="skill-bar-container"><div class="skill-bar-fill" style="width: 95%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Control de Stock y Trazabilidad</span>
+                                <div class="skill-bar-container"><div class="skill-bar-fill" style="width: 92%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Recepción y Despacho</span>
+                                <div class="skill-bar-container"><div class="skill-bar-fill" style="width: 90%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category-card">
+                        <div class="skill-category-header">
+                            <i class="fas fa-microchip"></i>
+                            <h3>Tecnología & Software</h3>
+                        </div>
+                        <div class="skills-items-grid">
+                            <div class="skill-item">
+                                <span class="skill-name">Oracle Inventory</span>
+                                <div class="skill-bar-container"><div class="skill-bar-fill" style="width: 88%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Microsoft Excel</span>
+                                <div class="skill-bar-container"><div class="skill-bar-fill" style="width: 90%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">HTML / CSS / JavaScript</span>
+                                <div class="skill-bar-container"><div class="skill-bar-fill" style="width: 70%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category-card">
+                        <div class="skill-category-header">
+                            <i class="fas fa-users-gear"></i>
+                            <h3>Gestión & Liderazgo</h3>
+                        </div>
+                        <div class="skills-items-grid">
+                            <div class="skill-item">
+                                <span class="skill-name">Liderazgo de Equipos</span>
+                                <div class="skill-bar-container"><div class="skill-bar-fill" style="width: 88%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Auditorías y KPIs Logísticos</span>
+                                <div class="skill-bar-container"><div class="skill-bar-fill" style="width: 90%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Coordinación Operativa Regional</span>
+                                <div class="skill-bar-container"><div class="skill-bar-fill" style="width: 92%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+              
+            </div>
+
+             <div class="soft-skills-container">
+                    <span class="soft-skill-tag">Trabajo en Equipo</span>
+                    <span class="soft-skill-tag">Comunicación Asertiva</span>
+                    <span class="soft-skill-tag">Adaptabilidad</span>
+                    <span class="soft-skill-tag">Orientación a Resultados</span>
+                    <span class="soft-skill-tag">Español Nativo · Inglés Básico</span>
+                </div>
+        </section>
+
+
+<section class="section-services" id="servicios">
+    <div class="container">
+        <div class="section-header-group text-center">
+            <span class="section-subtitle">Soluciones Profesionales</span>
+            <h2 class="section-title">Servicios que Ofrezco</h2>
+            <div class="underline-accent center"></div>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card" data-aos="fade-up">
+                <div class="service-icon">
+                    <i class="fas fa-barcode"></i>
+                </div>
+                <h3>Gestión de Inventarios</h3>
+                <p>Implementación de sistemas de control físico y digital. Especialista en trazabilidad total, registro preciso de ingresos/egresos y conciliación de stock para eliminar discrepancias operativas.</p>
+                <a href="servicios/gestion-inventarios.html" class="btn-service-more">
+                    Más detalles <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="service-icon">
+                    <i class="fas fa-truck-ramp-box"></i>
+                </div>
+                <h3>Recepción y Despacho</h3>
+                <p>Optimización del flujo de entrada de mercadería y expedición. Coordinación logística de pedidos, auditoría de remitos y garantía de cumplimiento en los tiempos de entrega (OTIF).</p>
+                <a href="servicios/recepcion-despacho.html" class="btn-service-more">
+                    Más detalles <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="service-icon">
+                    <i class="fas fa-warehouse"></i>
+                </div>
+                <h3>Gestión de Bodegas</h3>
+                <p>Diseño de layouts eficientes y zonificación estratégica (ABC). Maximización del uso de espacio, gestión de estanterías y mejora en la rotación de productos críticos.</p>
+                <a href="servicios/gestion-bodegas.html" class="btn-service-more">
+                    Más detalles <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="service-icon">
+                    <i class="fas fa-clipboard-check"></i>
+                </div>
+                <h3>Control Operativo</h3>
+                <p>Supervisión directa de KPIs operativos. Monitoreo de productividad diaria, planificación de turnos y coordinación de equipos para asegurar un flujo de trabajo sin interrupciones.</p>
+                <a href="servicios/control-operativo.html" class="btn-service-more">
+                    Más detalles <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="service-icon">
+                    <i class="fas fa-arrows-spin"></i>
+                </div>
+                <h3>Optimización de Procesos</h3>
+                <p>Identificación de "cuellos de botella" y aplicación de metodologías Lean. Estandarización de procedimientos (SOP) para reducir tiempos muertos y costos operativos.</p>
+                <a href="servicios/optimizacion-procesos.html" class="btn-service-more">
+                    Más detalles <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+                <div class="service-icon">
+                    <i class="fas fa-handshake-angle"></i>
+                </div>
+                <h3>Apoyo Logístico</h3>
+                <p>Soporte integral en contingencias operativas. Adaptabilidad a entornos dinámicos de alta exigencia y liderazgo colaborativo para la resolución de problemas en planta.</p>
+                <a href="servicios/apoyo-logistico.html" class="btn-service-more">
+                    Más detalles <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="section-projects" id="proyectos">
+    <div class="container">
+        <div class="section-header-group text-center">
+            <span class="section-subtitle">Innovación Digital</span>
+            <h2 class="section-title">Mis Herramientas & Desarrollos</h2>
+            <div class="underline-accent center"></div>
+        </div>
+
+        <div class="boxly-feature" id="boxly">
+            <div class="bf-text">
+                <span class="bf-badge"><i class="fas fa-star"></i> Herramienta destacada · creada por mí</span>
+                <h3 class="bf-title">Boxly <small>Control de inventario</small></h3>
+                <p class="bf-lead">La app de control de inventario que desarrollé y que uso junto con Oracle Inventory. Stock claro y en tiempo real, con escáner de códigos y contabilidad integrada.</p>
+                <div class="bf-pair" aria-label="Oracle Inventory más Boxly">
+                    <span><i class="fas fa-database"></i> Oracle Inventory</span>
+                    <b>+</b>
+                    <span class="bf-pair-hot"><i class="fas fa-boxes-stacked"></i> Boxly</span>
+                </div>
+                <a href="https://boxly-inventario.vercel.app/" class="bf-btn" target="_blank" rel="noopener noreferrer">Abrir Boxly <i class="fas fa-arrow-up-right-from-square"></i></a>
+            </div>
+            <div class="bf-panel">
+                <div class="bf-win"><span class="win-dots"><i></i><i></i><i></i></span><span class="bf-url">boxly-inventario.vercel.app</span></div>
+                <ul class="bf-list">
+                    <li><i class="fas fa-warehouse"></i><div><strong>Stock multi-depósito</strong><span>Existencias en tiempo real por cada depósito</span></div></li>
+                    <li><i class="fas fa-barcode"></i><div><strong>Escáner de códigos de barras</strong><span>Identificá y registrá productos sin tipear</span></div></li>
+                    <li><i class="fas fa-bell"></i><div><strong>Alertas automáticas de stock</strong><span>Avisos antes de que algo se agote</span></div></li>
+                    <li><i class="fas fa-chart-line"></i><div><strong>Contabilidad integrada</strong><span>Cada venta o compra queda registrada</span></div></li>
+                </ul>
+            </div>
+        </div>
+
+
+<div class="projects-slider-container">
+            <button id="btnPrevProject" class="slider-arrow slider-arrow-prev" title="Anterior" aria-label="Proyecto anterior">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button id="btnNextProject" class="slider-arrow slider-arrow-next" title="Siguiente" aria-label="Proyecto siguiente">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            <div class="projects-grid">
+
+                <div class="project-card" data-features="Cotizaciones y facturas profesionales|Firma digital en pantalla|Envío directo por WhatsApp|Listas en segundos desde el celular" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-icon-container">
+                        <i class="fas fa-file-signature app-huge-icon"></i>
+                        <div class="project-overlay">
+                            <a href="https://miguel-coronell.github.io/Gestor-PRO/" class="btn-project-link" target="_blank">Abrir App <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-name">Gestor PRO</h3>
+                        <p class="project-tag">Cotizaciones y Facturación</p>
+                        <p class="project-description">Cotizaciones y facturas profesionales con firma digital en pantalla y envío directo por WhatsApp, listas en segundos desde el celular.</p>
+                        <div class="project-tech-tags">
+                            <span><i class="fas fa-signature"></i> Firma Digital</span>
+                            <span><i class="fab fa-whatsapp"></i> WhatsApp</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-features="Indemnización, preaviso, SAC y vacaciones|Nómina mensual y quincenal|Recibos de haberes en PDF|Compartí por WhatsApp o correo" data-aos="fade-up">
+                    <div class="project-icon-container">
+                        <i class="fas fa-calculator app-huge-icon"></i>
+                        <div class="project-overlay">
+                            <a href="https://nominaar.vercel.app/" class="btn-project-link" target="_blank" rel="noopener noreferrer">Abrir App <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-name">Nómina AR</h3>
+                        <p class="project-tag">Legal-Tech · RR.HH. · Argentina</p>
+                        <p class="project-description">Liquidaciones laborales para Argentina: indemnizaciones, preaviso, SAC y vacaciones según la LCT 20.744 y la Ley 27.802, con nómina mensual y recibos en PDF.</p>
+                        <div class="project-tech-tags">
+                            <span><i class="fas fa-scale-balanced"></i> LCT 20.744</span>
+                            <span><i class="fas fa-file-pdf"></i> Recibos PDF</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-features="Liquidación bajo el Código Sustantivo del Trabajo|Proyección de costo empresa|Aportes de ley|Exporta a PDF / WhatsApp" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-icon-container">
+                        <i class="fas fa-file-contract app-huge-icon"></i>
+                        <div class="project-overlay">
+                            <a href="https://miguel-coronell.github.io/laboralpro-liquidacion/" class="btn-project-link" target="_blank">Abrir App <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-name">LaboralPro</h3>
+                        <p class="project-tag">Legal-Tech · Colombia</p>
+                        <p class="project-description">Calculadora de liquidación de contratos bajo el Código Sustantivo del Trabajo colombiano, con proyección de costo empresa y aportes de ley.</p>
+                        <div class="project-tech-tags">
+                            <span><i class="fas fa-scale-balanced"></i> CST Colombia</span>
+                            <span><i class="fas fa-file-pdf"></i> PDF / WhatsApp</span>
+                        </div>
+                    </div>
+                </div>
+
+               
+
+               
+
+            </div>
+        </div>
+
+        <div class="slider-hint text-center">
+            <p><i class="fas fa-arrows-left-right"></i> Desliza o usa las flechas para explorar mis herramientas digitales</p>
+        </div>
+    </div>
+</section>
+
+<section class="section-faq" id="faq">
+    <div class="container">
+        <div class="section-header-group">
+            <span class="section-subtitle">Preguntas Frecuentes</span>
+            <h2 class="section-title">Consultas Comunes</h2>
+            <div class="underline-accent"></div>
+        </div>
+
+        <div class="faq-container">
+            <div class="faq-chips" role="tablist" aria-label="Categorías de preguntas"><button type="button" class="faq-chip active" data-cat="perfil" role="tab" aria-selected="true"><i class="fas fa-user"></i> Perfil y disponibilidad</button><button type="button" class="faq-chip" data-cat="logistica" role="tab" aria-selected="false"><i class="fas fa-warehouse"></i> Logística y operaciones</button><button type="button" class="faq-chip" data-cat="herramientas" role="tab" aria-selected="false"><i class="fas fa-laptop-code"></i> Boxly y herramientas</button><button type="button" class="faq-chip" data-cat="contratar" role="tab" aria-selected="false"><i class="fas fa-handshake"></i> Cómo trabajar conmigo</button></div>
+
+            <div class="faq-item" data-cat="perfil">
+                <div class="faq-question">
+                    <h3><i class="fas fa-clock"></i> ¿Cuál es tu disponibilidad para nuevos proyectos en 2026?</h3>
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Actualmente estoy disponible para integrarme a equipos de trabajo o liderar proyectos de consultoría logística y tecnológica en Mendoza o de forma remota.</p>
+                </div>
+            </div>
+
+            <div class="faq-item" data-cat="perfil">
+                <div class="faq-question">
+                    <h3><i class="fas fa-location-dot"></i> ¿Dónde estás y trabajás de forma remota?</h3>
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Vivo en Mendoza, Argentina, y estoy disponible para trabajo presencial en la zona. Para proyectos de consultoría y desarrollo también puedo trabajar de forma remota. Mi experiencia operativa previa fue en la región Caribe de Colombia.</p>
+                </div>
+            </div>
+
+            <div class="faq-item" data-cat="perfil">
+                <div class="faq-question">
+                    <h3><i class="fas fa-graduation-cap"></i> ¿Qué formación tenés?</h3>
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Estoy cursando la Licenciatura en Logística en la Universidad Nacional de Cuyo (desde 2024). Soy Tecnólogo en Gestión Naviera y Portuaria (Unitecnar, Barranquilla, 2011–2015) y cuento con un Diplomado en Planificación y Gestión Portuaria.</p>
+                </div>
+            </div>
+
+            <div class="faq-item" data-cat="perfil">
+                <div class="faq-question">
+                    <h3><i class="fas fa-language"></i> ¿Qué idiomas manejás?</h3>
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Español nativo e inglés básico.</p>
+                </div>
+            </div>
+
+            <div class="faq-item" data-cat="logistica">
+                <div class="faq-question">
+                    <h3><i class="fas fa-boxes-stacked"></i> ¿Qué experiencia tenés en gestión de inventarios?</h3>
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Entre septiembre de 2022 y agosto de 2024 trabajé en Directv / Redes Inteligentes S.A.S. (Colombia), donde mantuve la precisión del stock mediante auditorías y conciliaciones periódicas con Oracle Inventory.</p>
+                </div>
+            </div>
+
+            <div class="faq-item" data-cat="logistica">
+                <div class="faq-question">
+                    <h3><i class="fas fa-truck-fast"></i> ¿Qué volumen de despachos gestionaste?</h3>
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Entre 120 y 400 despachos mensuales, cumpliendo las entregas programadas.</p>
+                </div>
+            </div>
+
+            <div class="faq-item" data-cat="logistica">
+                <div class="faq-question">
+                    <h3><i class="fas fa-map-location-dot"></i> ¿Cómo es tu experiencia de coordinación regional?</h3>
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Coordiné operaciones de forma sostenida en cinco departamentos de Colombia: Atlántico, Bolívar, Sucre, Magdalena y Córdoba. Mi perfil incluye liderazgo de equipos y seguimiento de indicadores logísticos.</p>
+                </div>
+            </div>
+
+            <div class="faq-item" data-cat="logistica">
+                <div class="faq-question">
+                    <h3><i class="fas fa-clipboard-check"></i> ¿Cómo reducís los errores de registro y codificación?</h3>
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Con controles internos y seguimiento documental. En mi última experiencia esto permitió reducir las incidencias de registro y codificación.</p>
+                </div>
+            </div>
+
+            <div class="faq-item" data-cat="logistica">
+                <div class="faq-question">
+                    <h3><i class="fas fa-dolly"></i> ¿Tenés experiencia en recepción y manejo de equipos de depósito?</h3>
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Sí. En Amazona Center (Barranquilla, 2013) me ocupé del almacenamiento estratégico y la clasificación de productos para cumplir los tiempos de despacho, y operé montacargas y cargadores hidráulicos de forma segura.</p>
+                </div>
+            </div>
+
+            <div class="faq-item" data-cat="logistica">
+                <div class="faq-question">
+                    <h3><i class="fas fa-list-check"></i> ¿Qué servicios ofrecés?</h3>
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Gestión de inventarios, recepción y despacho, gestión de bodegas, control operativo, optimización de procesos y apoyo logístico. Podés ver el detalle de cada uno en la sección Servicios.</p>
+                </div>
+            </div>
+
+            <div class="faq-item" data-cat="herramientas">
+                <div class="faq-question">
+                    <h3><i class="fas fa-boxes-stacked"></i> ¿Qué es Boxly?</h3>
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Es una app de control de inventario que desarrollé yo mismo. Maneja stock multi-depósito en tiempo real, tiene escáner de códigos de barras, alertas automáticas de stock y contabilidad integrada por cada venta o compra. La uso junto con Oracle Inventory.</p>
+                </div>
+            </div>
+
+            <div class="faq-item" data-cat="herramientas">
+                <div class="faq-question">
+                    <h3><i class="fas fa-link"></i> ¿Cómo usás Boxly junto con Oracle Inventory?</h3>
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Oracle Inventory es el sistema con el que trabajé en la operación. Boxly es mi herramienta propia y la utilizo en conjunto con él para llevar el control del stock. Si querés ver cómo lo aplicaría en tu operación, escribime y lo conversamos.</p>
+                </div>
+            </div>
+
+            <div class="faq-item" data-cat="herramientas">
+                <div class="faq-question">
+                    <h3><i class="fas fa-laptop-code"></i> ¿Cómo combinás la logística con el desarrollo de software?</h3>
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Uso mi experiencia operativa en depósitos para identificar cuellos de botella y desarrollo soluciones digitales a medida, como Boxly, que automatizan tareas manuales y reducen errores en la cadena de suministro.</p>
+                </div>
+            </div>
+
+            <div class="faq-item" data-cat="herramientas">
+                <div class="faq-question">
+                    <h3><i class="fas fa-tools"></i> ¿Qué tecnologías utilizás principalmente?</h3>
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Me enfoco en el ecosistema web (HTML5, CSS3, JavaScript) para interfaces profesionales, además de Excel avanzado con macros (VBA) para el análisis de datos logísticos y Oracle Inventory como sistema de gestión de stock.</p>
+                </div>
+            </div>
+
+            <div class="faq-item" data-cat="herramientas">
+                <div class="faq-question">
+                    <h3><i class="fas fa-file-invoice-dollar"></i> ¿Tus aplicaciones legales están actualizadas?</h3>
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Nómina AR está actualizada a la LCT 20.744 y a la Ley 27.802 de Modernización Laboral. Son estimaciones orientativas: conviene verificar siempre con un profesional matriculado antes de usarlas como documento oficial.</p>
+                </div>
+            </div>
+
+            <div class="faq-item" data-cat="contratar">
+                <div class="faq-question">
+                    <h3><i class="fas fa-handshake"></i> ¿Trabajás en relación de dependencia o por proyecto?</h3>
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Estoy abierto a ambas modalidades: integrarme a un equipo o liderar proyectos puntuales de consultoría logística y tecnológica.</p>
+                </div>
+            </div>
+
+            <div class="faq-item" data-cat="contratar">
+                <div class="faq-question">
+                    <h3><i class="fas fa-comments"></i> ¿Cuál es la mejor forma de contactarte?</h3>
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Por WhatsApp al +54 261 386 3563, por correo a miguelcarrasquillac@gmail.com o con el formulario de la sección Contacto.</p>
+                </div>
+            </div>
+
+            <div class="faq-item" data-cat="contratar">
+                <div class="faq-question">
+                    <h3><i class="fas fa-file-pdf"></i> ¿Puedo descargar tu CV en PDF?</h3>
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Sí. En la parte superior de la página tenés el botón con el ícono de PDF para descargarlo.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+<section class="section-journey" id="recorrido">
+    <div class="container">
+        <div class="section-header-group text-center">
+            <span class="section-subtitle">Así trabajo</span>
+            <h2 class="section-title">El Recorrido de un Pedido</h2>
+            <div class="underline-accent center"></div>
+            <p class="journey-intro">Cada pedido pasa por cinco etapas. Tocá cada una para ver qué controles aplico, qué errores evito y con qué herramientas.</p>
+        </div>
+
+        <div class="journey" id="journey">
+            <div class="journey-track" role="tablist" aria-label="Etapas del pedido">
+                <div class="journey-line"><div class="journey-line-fill" id="journeyFill"></div></div>
+                <button class="journey-node active" role="tab" aria-selected="true" aria-controls="journeyPanel" data-step="0"><span class="jn-dot"><i class="fas fa-truck-ramp-box"></i></span><span class="jn-label">Recepción</span></button>
+                <button class="journey-node" role="tab" aria-selected="false" aria-controls="journeyPanel" data-step="1"><span class="jn-dot"><i class="fas fa-barcode"></i></span><span class="jn-label">Codificación</span></button>
+                <button class="journey-node" role="tab" aria-selected="false" aria-controls="journeyPanel" data-step="2"><span class="jn-dot"><i class="fas fa-clipboard-check"></i></span><span class="jn-label">Control de stock</span></button>
+                <button class="journey-node" role="tab" aria-selected="false" aria-controls="journeyPanel" data-step="3"><span class="jn-dot"><i class="fas fa-dolly"></i></span><span class="jn-label">Despacho</span></button>
+                <button class="journey-node" role="tab" aria-selected="false" aria-controls="journeyPanel" data-step="4"><span class="jn-dot"><i class="fas fa-route"></i></span><span class="jn-label">Trazabilidad</span></button>
+            </div>
+
+            <div class="journey-panel" id="journeyPanel" role="tabpanel" aria-live="polite">
+                <div class="jp-head">
+                    <span class="jp-step" id="jpStep">Etapa 1 de 5</span>
+                    <h3 id="jpTitle"></h3>
+                    <p id="jpLead"></p>
+                </div>
+                <div class="jp-cols">
+                    <div class="jp-col">
+                        <h4><i class="fas fa-list-check"></i> Qué controlo</h4>
+                        <ul id="jpDo"></ul>
+                    </div>
+                    <div class="jp-col">
+                        <h4><i class="fas fa-triangle-exclamation"></i> Qué error evito</h4>
+                        <p id="jpRisk"></p>
+                        <div class="jp-tools" id="jpTools"></div>
+                    </div>
+                </div>
+                <div class="jp-actions">
+                    <button type="button" class="jp-btn" id="jpPrev"><i class="fas fa-arrow-left"></i> Anterior</button>
+                    <a href="#contacto" class="jp-btn jp-cta" id="jpCta" hidden><i class="fas fa-envelope"></i> Quiero este control en mi operación</a>
+                    <button type="button" class="jp-btn jp-next" id="jpNext">Siguiente <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <section class="section-contact" id="contacto">
+            <div class="container">
+                <div class="contact-grid">
+                    
+                    <div class="contact-info-column" data-aos="fade-right">
+                        <div class="section-header-group">
+                            <span class="section-subtitle">Conectemos</span>
+                            <h2 class="section-title">¿Listo para potenciar <br>tu logística?</h2>
+                            <div class="underline-accent"></div>
+                        </div>
+                        
+                        <p class="contact-text">
+                            Estoy abierto a nuevas oportunidades laborales, proyectos de consultoría 
+                            o simplemente a intercambiar ideas sobre la cadena de suministro y tecnología.
+                        </p>
+
+                        <div class="contact-details-list">
+                            <div class="contact-item-box">
+                                <div class="icon-circle">
+                                    <i class="fas fa-envelope-open-text"></i>
+                                </div>
+                                <div class="item-text">
+                                    <span>Escríbeme a</span>
+                                    <strong>miguelcarrasquillac@gmail.com</strong>
+                                </div>
+                            </div>
+
+                            <div class="contact-item-box">
+                                <div class="icon-circle">
+                                    <i class="fas fa-phone-volume"></i>
+                                </div>
+                                <div class="item-text">
+                                    <span>Llamadas / WhatsApp</span>
+                                    <strong>+54 261 386 3563</strong>
+                                </div>
+                            </div>
+
+                            <div class="contact-item-box">
+                                <div class="icon-circle">
+                                    <i class="fas fa-location-dot"></i>
+                                </div>
+                                <div class="item-text">
+                                    <span>Ubicación</span>
+                                    <strong>Mendoza, Argentina</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        
+                    </div>
+
+                    <div class="contact-form-column" data-aos="fade-left">
+                        <div class="form-card">
+                            <form id="cvContactForm" class="interactive-form">
+                                <div class="form-group">
+                                    <label for="name">Nombre Completo</label>
+                                    <input type="text" id="name" name="name" placeholder="Ej. Juan Pérez" required>
+                                </div>
+                                
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="email">Email</label>
+                                        <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="subject">Asunto</label>
+                                        <input type="text" id="subject" name="subject" placeholder="Propuesta laboral">
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="message">Mensaje</label>
+                                    <textarea id="message" name="message" rows="4" placeholder="¿En qué puedo ayudarte?" required></textarea>
+                                </div>
+
+                                <button type="submit" class="btn-submit-form">
+                                    <span>Enviar Mensaje</span>
+                                    <i class="fas fa-paper-plane"></i>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+   <footer class="main-footer">
+    <div class="footer-top-accent"></div>
+    <div class="container footer-grid">
+        <div class="footer-column brand-col">
+            <div class="logo">
+                <span class="logo-bold">MIGUEL</span>CARRASQUILLA
+            </div>
+            <p class="footer-bio">
+                Especialista en optimización de procesos logísticos y gestión de depósitos de alta densidad. Soluciones eficientes y orientadas a datos para la cadena de suministro.
+            </p>
+            <div class="footer-socials">
+                <a href="#" class="social-icon social-linkedin" title="LinkedIn" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://wa.me/5492613863563" class="social-icon social-whatsapp" title="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+                <a href="mailto:miguelcarrasquillac@gmail.com" class="social-icon social-email" title="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+
+      <div class="footer-column links-col">
+            <h4 class="footer-title">Navegación</h4>
+            <ul class="footer-links">
+                <li><a href="#perfil"><i class="fas fa-chevron-right"></i> Perfil</a></li>
+                <li><a href="#experiencia"><i class="fas fa-chevron-right"></i> Experiencia</a></li>
+                <li><a href="#educacion"><i class="fas fa-chevron-right"></i> Educación</a></li>
+                <li><a href="#habilidades"><i class="fas fa-chevron-right"></i> Habilidades</a></li>
+                <li><a href="#servicios"><i class="fas fa-chevron-right"></i> Servicios</a></li>
+                <li><a href="#proyectos"><i class="fas fa-chevron-right"></i> Proyectos</a></li>
+                <li><a href="#faq"><i class="fas fa-chevron-right"></i> FAQ</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column contact-col">
+            <h4 class="footer-title">Contacto</h4>
+            <ul class="footer-contact-list">
+                <li><a href="mailto:miguelcarrasquillac@gmail.com"><i class="fas fa-envelope"></i> miguelcarrasquillac@gmail.com</a></li>
+                <li><a href="tel:+5492613863563"><i class="fas fa-phone"></i> +54 261 386 3563</a></li>
+                <li><a href="#contacto"><i class="fas fa-paper-plane"></i> Enviar mensaje</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column status-col">
+            <h4 class="footer-title">Disponibilidad</h4>
+            <div class="status-indicator">
+                <span class="status-dot"></span>
+                <span>Disponible para proyectos 2026</span>
+            </div>
+            <p class="footer-location"><i class="fas fa-map-marker-alt"></i> Mendoza, Argentina</p>
+            <a class="btn-footer-download" id="btnDownloadFooter" href="https://drive.google.com/file/d/1J8k61wFWPwIf0eq4s4J7rJ_8GBw2aodY/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+                <i class="fas fa-file-pdf"></i> Versión Offline
+            </a>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="container bottom-flex">
+            <p>© <span id="footerYear">2026</span> Miguel Carrasquilla. Todos los derechos reservados.</p>
+            <div class="designer-tag">
+                Logística &amp; Operaciones · Mendoza
+            </div>
+            <div class="footer-scroll-top">
+                <button type="button" class="scroll-btn" id="scrollTopBtn" aria-label="Volver arriba" title="Volver arriba">
+                    <i class="fas fa-chevron-up"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <aside class="mobile-sidebar" id="mobileSidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <span class="logo-bold">MIGUEL</span>CARRASQUILLA 
+            </div>
+            <button class="close-sidebar" id="closeSidebar">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="sidebar-content">
+            <ul class="sidebar-nav">
+                <li><a href="#perfil" class="sidebar-link"><i class="fas fa-user"></i> Perfil</a></li>
+                <li><a href="#experiencia" class="sidebar-link"><i class="fas fa-briefcase"></i> Experiencia</a></li>
+                <li><a href="#educacion" class="sidebar-link"><i class="fas fa-graduation-cap"></i> Educación</a></li>
+                <li><a href="#habilidades" class="sidebar-link"><i class="fas fa-tools"></i> Habilidades</a></li>
+                <li><a href="#servicios" class="sidebar-link"><i class="fas fa-handshake-angle"></i> Servicios</a></li>
+                <li><a href="#proyectos" class="sidebar-link"><i class="fas fa-laptop-code"></i> Proyectos</a></li>
+                <li><a href="#faq" class="sidebar-link"><i class="fas fa-question-circle"></i> FAQ</a></li>
+                <li><a href="#contacto" class="sidebar-link"><i class="fas fa-envelope"></i> Contacto</a></li>
+            </ul>
+            <div class="sidebar-footer">
+                <a class="btn-primary full-width" id="btnDownloadMobile" href="https://drive.google.com/file/d/1J8k61wFWPwIf0eq4s4J7rJ_8GBw2aodY/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+                    <i class="fas fa-file-pdf"></i> Descargar CV
+                </a>
+            </div>
+        </div>
+    </aside>
+
+    <div class="modal-overlay" id="modalSuccess">
+        <div class="modal-content">
+            <div class="modal-icon-success">
+                <i class="fas fa-check"></i>
+            </div>
+            <h3 class="modal-title">¡Mensaje Enviado!</h3>
+            <p class="modal-text">Gracias por contactarte, Miguel te responderá a la brevedad.</p>
+            <button class="btn-primary" id="btnCloseModal">Entendido</button>
+        </div>
+    </div>
+
+    <div id="print-area" class="print-only">
+        <div class="print-header">
+            <h1>MIGUEL CARRASQUILLA CORONELL</h1>
+            <p>Especialista en Logística | Mendoza, Argentina</p>
+            <div class="print-contact-info">
+                <span><i class="fas fa-envelope"></i> miguelcarrasquillac@gmail.com</span> | 
+                <span><i class="fas fa-phone"></i> +54 261 386 3563</span> | 
+                <span><i class="fab fa-linkedin"></i> linkedin.com/in/miguel-carrasquilla</span>
+            </div>
+        </div>
+        <hr class="print-divider">
+        <div id="print-content-dynamic"></div>
+        <footer class="print-footer">
+            <p>Documento generado digitalmente - 2026</p>
+        </footer>
+    </div>
+<script src="script.js" defer></script>
+<script src="stack-apps.js?v=10" defer></script>
+<script src="menu.js?v=10" defer></script>
+<script src="reveal.js?v=10" defer></script>
+<script src="flip-cards.js?v=10" defer></script>
+<script src="recorrido.js?v=11" defer></script>
+<script src="faq-cats.js?v=11" defer></script>
+    </body>
+</html>
+
