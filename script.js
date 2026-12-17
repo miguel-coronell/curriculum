@@ -217,39 +217,7 @@ const initContactForm = () => {
         return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
     };
 
-    // 2. MANEJO DEL ENVÍO (SUBMIT)
-    form.addEventListener('submit', async (e) => {
-        e.preventDefault();
-
-        // Extraemos valores
-        const formData = new FormData(form);
-        const data = Object.fromEntries(formData.entries());
-
-        // Validación básica previa
-        if (!isValidEmail(data.email)) {
-            alert("Por favor, ingresa un correo electrónico válido."); // Fallback rápido
-            return;
-        }
-
-        // ESTADO: ENVIANDO (Visual Feedback)
-        const originalBtnHTML = btnSubmit.innerHTML;
-        btnSubmit.disabled = true;
-        btnSubmit.innerHTML = '<span>Enviando...</span> <i class="fas fa-circle-notch fa-spin"></i>';
-
-        // SIMULACIÓN DE ENVÍO (Simulamos un delay de red de 1.5s)
-        // Aquí podrías integrar servicios como EmailJS o Formspree
-        setTimeout(() => {
-            // ÉXITO: Mostramos Modal
-            showModal(modalSuccess);
-            
-            // Reset del formulario y el botón
-            form.reset();
-            btnSubmit.disabled = false;
-            btnSubmit.innerHTML = originalBtnHTML;
-            
-            console.log("📨 Datos capturados:", data);
-        }, 1500);
-    });
+    // 2. El envío real (WhatsApp / correo) se maneja en contact-enhance.js
 
     // 3. LÓGICA DE MODALES
     const showModal = (modal) => {
