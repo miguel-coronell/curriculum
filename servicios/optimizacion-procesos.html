@@ -17,7 +17,9 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="../style.css?v=10">
-    <link rel="stylesheet" href="../theme-logistica.css?v=10">
+    <link rel="stylesheet" href="../theme-logistica.css?v=12">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Optimización de Procesos", "provider": {"@type": "Person", "name": "Miguel Carrasquilla", "jobTitle": "Especialista en Logística", "address": {"@type": "PostalAddress", "addressLocality": "Mendoza", "addressCountry": "AR"}}, "serviceType": "Logística", "areaServed": "Argentina"}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué es Lean?", "acceptedAnswer": {"@type": "Answer", "text": "Es una forma de trabajar centrada en eliminar desperdicios (esperas, movimientos innecesarios, retrabajo, exceso de inventario) y concentrar el esfuerzo en lo que realmente agrega valor."}}, {"@type": "Question", "name": "¿Qué es 5S?", "acceptedAnswer": {"@type": "Answer", "text": "Es una herramienta Lean de orden y disciplina en el puesto de trabajo: clasificar, ordenar, limpiar, estandarizar y sostener."}}, {"@type": "Question", "name": "¿Qué es un SOP?", "acceptedAnswer": {"@type": "Answer", "text": "Un procedimiento operativo estándar: un documento claro y paso a paso que explica cómo se hace una tarea para que se ejecute siempre de la misma forma."}}, {"@type": "Question", "name": "¿Cuánto tardan en verse resultados?", "acceptedAnswer": {"@type": "Answer", "text": "Depende del alcance. Las primeras mejoras suelen aparecer al corregir los cuellos de botella más evidentes; no prometo plazos sin hacer antes el diagnóstico."}}, {"@type": "Question", "name": "¿Hay que frenar la operación para mejorarla?", "acceptedAnswer": {"@type": "Answer", "text": "No. El mapeo se hace observando la operación real, y los cambios se implementan de forma gradual."}}]}</script>
 </head>
 <body>
 
@@ -113,7 +115,7 @@
                 </p>
 
                 <div class="service-hero-cta" data-aos="fade-up">
-                    <a href="../index.html#contacto" class="btn-primary">
+                    <a href="../index.html?servicio=Optimizaci%C3%B3n%20de%20Procesos#contacto" class="btn-primary">
                         <i class="fas fa-envelope"></i> Contactar ahora
                     </a>
                     <a href="../index.html#servicios" class="btn-secondary">
@@ -138,8 +140,51 @@
             </div>
         </section>
 
+                <!-- ÍNDICE DE LA PÁGINA -->
+        <nav class="svc-toc" aria-label="Contenido de la página">
+            <div class="container svc-toc-inner">
+                <a href="#problemas" class="toc-chip">Problemas</a>
+                <a href="#alcance" class="toc-chip">Alcance</a>
+                <a href="#entregables" class="toc-chip">Entregables</a>
+                <a href="#metodologia" class="toc-chip">Método</a>
+                <a href="#antes-despues" class="toc-chip">Antes y después</a>
+                <a href="#kpis" class="toc-chip">Indicadores</a>
+                <a href="#faq" class="toc-chip">Preguntas</a>
+            </div>
+        </nav>
+
+        <!-- PROBLEMAS -->
+        <section class="service-block " id="problemas">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Cuándo lo necesitás</span>
+                    <h2 class="section-title">¿Te suena familiar?</h2>
+                    <div class="underline-accent"></div>
+                    <p class="section-intro-text">Estas son las situaciones más comunes que llevan a pedir este servicio, y cómo las resuelvo.</p>
+                </div>
+                <div class="pain-grid">
+                    <div class="pain-card" data-aos="fade-up">
+                        <div class="pain-problem"><i class="fas fa-hourglass-half"></i><span class="pain-tag">Te pasa que…</span><h3>Procesos con esperas y tiempos muertos</h3></div>
+                        <div class="pain-solution"><span class="pain-tag ok"><i class="fas fa-circle-check"></i> Cómo lo resuelvo</span><p>Análisis del flujo para ubicar dónde se acumulan demoras y rediseño de la secuencia de trabajo.</p></div>
+                    </div>
+                    <div class="pain-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="pain-problem"><i class="fas fa-clone"></i><span class="pain-tag">Te pasa que…</span><h3>Tareas duplicadas y retrabajo</h3></div>
+                        <div class="pain-solution"><span class="pain-tag ok"><i class="fas fa-circle-check"></i> Cómo lo resuelvo</span><p>Mapeo de procesos para eliminar pasos repetidos y reprocesos.</p></div>
+                    </div>
+                    <div class="pain-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="pain-problem"><i class="fas fa-user-lock"></i><span class="pain-tag">Te pasa que…</span><h3>Todo depende de una sola persona</h3></div>
+                        <div class="pain-solution"><span class="pain-tag ok"><i class="fas fa-circle-check"></i> Cómo lo resuelvo</span><p>SOP claros que permiten que el proceso se ejecute igual sin importar quién lo haga.</p></div>
+                    </div>
+                    <div class="pain-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="pain-problem"><i class="fas fa-sack-dollar"></i><span class="pain-tag">Te pasa que…</span><h3>Costos que se escapan en horas extra y desperdicio</h3></div>
+                        <div class="pain-solution"><span class="pain-tag ok"><i class="fas fa-circle-check"></i> Cómo lo resuelvo</span><p>Detección de gastos evitables y propuestas concretas de ahorro.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- QUÉ INCLUYE -->
-        <section class="service-block">
+        <section class="service-block" id="alcance">
             <div class="container">
                 <div class="section-header-group">
                     <span class="section-subtitle">Alcance</span>
@@ -202,8 +247,42 @@
             </div>
         </section>
 
+                <!-- ENTREGABLES -->
+        <section class="service-block " id="entregables">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Entregables</span>
+                    <h2 class="section-title">Qué te llevás al terminar</h2>
+                    <div class="underline-accent"></div>
+                    <p class="section-intro-text">Resultados concretos y tangibles, no solo recomendaciones.</p>
+                </div>
+                <div class="deliv-layout">
+                    <div class="deliv-col">
+                        <h3 class="sub-h"><i class="fas fa-box-open"></i> Lo que recibís</h3>
+                        <ol class="deliv-list">
+                        <li data-aos="fade-up"><span class="deliv-n">01</span><div><h3>Mapa del proceso actual</h3><p>Flujograma que muestra cómo se trabaja hoy, de punta a punta.</p></div></li>
+                        <li data-aos="fade-up" data-aos-delay="100"><span class="deliv-n">02</span><div><h3>Lista de cuellos de botella</h3><p>Demoras y desperdicios priorizados por impacto.</p></div></li>
+                        <li data-aos="fade-up"><span class="deliv-n">03</span><div><h3>Propuesta de proceso mejorado</h3><p>Nueva secuencia de trabajo, más simple y más corta.</p></div></li>
+                        <li data-aos="fade-up" data-aos-delay="100"><span class="deliv-n">04</span><div><h3>SOP documentados</h3><p>Procedimientos paso a paso para los procesos clave.</p></div></li>
+                        <li data-aos="fade-up"><span class="deliv-n">05</span><div><h3>Plan 5S / Kaizen</h3><p>Acciones de orden, limpieza y mejora continua adaptadas a tu operación.</p></div></li>
+                        <li data-aos="fade-up" data-aos-delay="100"><span class="deliv-n">06</span><div><h3>Indicadores de seguimiento</h3><p>Métricas para comprobar que la mejora se sostiene.</p></div></li>
+                        </ol>
+                    </div>
+                    <aside class="aud-col" data-aos="fade-left">
+                        <h3 class="sub-h"><i class="fas fa-bullseye"></i> ¿Para quién es?</h3>
+                        <div class="aud-list">
+                        <div class="aud-card"><i class="fas fa-seedling"></i><div><strong>Operaciones con crecimiento desordenado</strong><span>Que crecieron más rápido que sus procesos.</span></div></div>
+                        <div class="aud-card"><i class="fas fa-users"></i><div><strong>Equipos con alta rotación de personal</strong><span>Que necesitan procedimientos claros para incorporar gente.</span></div></div>
+                        <div class="aud-card"><i class="fas fa-rotate-left"></i><div><strong>Depósitos con retrabajo y demoras recurrentes</strong><span>Que quieren eliminarlos de raíz.</span></div></div>
+                        <div class="aud-card"><i class="fas fa-file-signature"></i><div><strong>Empresas que quieren estandarizar</strong><span>Y dejar el conocimiento documentado.</span></div></div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
         <!-- CÓMO TRABAJO -->
-        <section class="service-block">
+        <section class="service-block" id="metodologia">
             <div class="container">
                 <div class="section-header-group">
                     <span class="section-subtitle">Metodología</span>
@@ -289,8 +368,48 @@
             </div>
         </section>
 
+                <!-- ANTES-DESPUES -->
+        <section class="service-block " id="antes-despues">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Antes y después</span>
+                    <h2 class="section-title">El cambio que vas a notar</h2>
+                    <div class="underline-accent"></div>
+                    <p class="section-intro-text">Una comparación simple de cómo cambia la operación.</p>
+                </div>
+                <div class="cmp-wrap">
+                    <div class="cmp-head"><span class="bad">Sin este servicio</span><span class="good">Con este servicio</span></div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>Cada operario lo hace a su manera</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>Un procedimiento estándar para todos</span></div>
+                    </div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>Demoras sin causa clara</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>Cuellos de botella identificados y atacados</span></div>
+                    </div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>Capacitar a alguien nuevo lleva semanas</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>SOP que acortan la curva de aprendizaje</span></div>
+                    </div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>Mejoras que se pierden con el tiempo</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>Mejora continua con indicadores</span></div>
+                    </div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>Reprocesos y horas extra recurrentes</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>Menos retrabajo y costos evitables</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- BENEFICIOS -->
-        <section class="service-block">
+        <section class="service-block" id="beneficios">
             <div class="container">
                 <div class="section-header-group text-center">
                     <span class="section-subtitle">Resultados</span>
@@ -320,8 +439,66 @@
             </div>
         </section>
 
+                <!-- KPIS -->
+        <section class="service-block " id="kpis">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Medición</span>
+                    <h2 class="section-title">Indicadores que seguimos</h2>
+                    <div class="underline-accent"></div>
+                    <p class="section-intro-text">Lo que no se mide no se mejora. Estos son los indicadores clave de este servicio y cómo se calculan.</p>
+                </div>
+                <div class="kpidef-grid">
+                    <div class="kpidef" data-aos="fade-up">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Tiempo de ciclo</h3></div>
+                        <code>Tiempo total de un proceso, de inicio a fin</code>
+                        <p>Cuánto tarda realmente cada proceso clave.</p>
+                    </div>
+                    <div class="kpidef" data-aos="fade-up" data-aos-delay="100">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Tasa de retrabajo</h3></div>
+                        <code>Tareas rehechas ÷ tareas totales × 100</code>
+                        <p>Cuánto trabajo se hace dos veces.</p>
+                    </div>
+                    <div class="kpidef" data-aos="fade-up" data-aos-delay="200">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Tiempo de espera</h3></div>
+                        <code>Tiempo sin valor agregado dentro del proceso</code>
+                        <p>Cuánto se pierde esperando entre una etapa y otra.</p>
+                    </div>
+                    <div class="kpidef" data-aos="fade-up">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Cumplimiento de SOP</h3></div>
+                        <code>Auditorías conformes ÷ auditorías realizadas × 100</code>
+                        <p>Qué tanto se siguen los procedimientos definidos.</p>
+                    </div>
+                    <div class="kpidef" data-aos="fade-up" data-aos-delay="100">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Costo por operación</h3></div>
+                        <code>Costos operativos ÷ operaciones realizadas</code>
+                        <p>Cuánto cuesta cada pedido, movimiento o recepción.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESPALDO -->
+        <section class="service-block " id="respaldo">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Trayectoria</span>
+                    <h2 class="section-title">Experiencia que lo respalda</h2>
+                    <div class="underline-accent"></div>
+                </div>
+                <div class="proof-card" data-aos="fade-up">
+                    <div class="proof-main">
+                        <span class="proof-badge"><i class="fas fa-medal"></i> Respaldo en experiencia real</span>
+                        <h3>No es teoría: lo apliqué en operaciones reales</h3>
+                        <ul><li><i class="fas fa-circle-check"></i><span>Reducción de incidencias de registro y codificación mediante controles internos y seguimiento documental.</span></li><li><i class="fas fa-circle-check"></i><span>Operación estandarizada en múltiples almacenes de cinco departamentos de Colombia.</span></li><li><i class="fas fa-circle-check"></i><span>Formación en Gestión Naviera y Portuaria y diplomado en Planificación y Gestión Portuaria; actualmente cursando la Licenciatura en Logística.</span></li></ul>
+                    </div>
+                    <a href="../index.html#experiencia" class="proof-link">Ver mi trayectoria completa <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
         <!-- HERRAMIENTAS Y METODOLOGÍAS -->
-        <section class="service-block">
+        <section class="service-block" id="herramientas">
             <div class="container">
                 <div class="section-header-group">
                     <span class="section-subtitle">Herramientas</span>
@@ -344,6 +521,24 @@
             </div>
         </section>
 
+                <!-- FAQ -->
+        <section class="service-block " id="faq">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Preguntas frecuentes</span>
+                    <h2 class="section-title">Dudas habituales sobre este servicio</h2>
+                    <div class="underline-accent"></div>
+                </div>
+                <div class="sfaq-list">
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Qué es Lean?</span><i class="fas fa-plus"></i></summary><p>Es una forma de trabajar centrada en eliminar desperdicios (esperas, movimientos innecesarios, retrabajo, exceso de inventario) y concentrar el esfuerzo en lo que realmente agrega valor.</p></details>
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Qué es 5S?</span><i class="fas fa-plus"></i></summary><p>Es una herramienta Lean de orden y disciplina en el puesto de trabajo: clasificar, ordenar, limpiar, estandarizar y sostener.</p></details>
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Qué es un SOP?</span><i class="fas fa-plus"></i></summary><p>Un procedimiento operativo estándar: un documento claro y paso a paso que explica cómo se hace una tarea para que se ejecute siempre de la misma forma.</p></details>
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Cuánto tardan en verse resultados?</span><i class="fas fa-plus"></i></summary><p>Depende del alcance. Las primeras mejoras suelen aparecer al corregir los cuellos de botella más evidentes; no prometo plazos sin hacer antes el diagnóstico.</p></details>
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Hay que frenar la operación para mejorarla?</span><i class="fas fa-plus"></i></summary><p>No. El mapeo se hace observando la operación real, y los cambios se implementan de forma gradual.</p></details>
+                </div>
+            </div>
+        </section>
+
         <!-- CTA FINAL -->
         <section class="service-block">
             <div class="container">
@@ -352,16 +547,27 @@
                         <h3>¿Necesitás simplificar tus procesos?</h3>
                         <p>Conversemos sobre dónde se está perdiendo tiempo y dinero en tu operación.</p>
                     </div>
-                    <a href="../index.html#contacto" class="btn-primary">
+                    <a href="../index.html?servicio=Optimizaci%C3%B3n%20de%20Procesos#contacto" class="btn-primary">
                         <i class="fas fa-envelope"></i> Escribime ahora
                     </a>
+                </div>
+
+                                <div class="rel-block">
+                    <h3 class="sub-h"><i class="fas fa-layer-group"></i> Otros servicios que pueden interesarte</h3>
+                    <div class="rel-grid">
+                    <a href="gestion-inventarios.html" class="rel-card"><span class="rel-ic"><i class="fas fa-barcode"></i></span><div><strong>Gestión de Inventarios</strong><small>Control de stock y trazabilidad</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    <a href="recepcion-despacho.html" class="rel-card"><span class="rel-ic"><i class="fas fa-truck-ramp-box"></i></span><div><strong>Recepción y Despacho</strong><small>Entradas, salidas y OTIF</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    <a href="gestion-bodegas.html" class="rel-card"><span class="rel-ic"><i class="fas fa-warehouse"></i></span><div><strong>Gestión de Bodegas</strong><small>Layout, zonificación y espacio</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    <a href="control-operativo.html" class="rel-card"><span class="rel-ic"><i class="fas fa-clipboard-check"></i></span><div><strong>Control Operativo</strong><small>KPIs, turnos y equipos</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    <a href="apoyo-logistico.html" class="rel-card"><span class="rel-ic"><i class="fas fa-handshake-angle"></i></span><div><strong>Apoyo Logístico</strong><small>Contingencias y refuerzo en planta</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    </div>
                 </div>
 
                 <div class="other-services-nav">
                     <a href="control-operativo.html" class="other-service-link">
                         <i class="fas fa-arrow-left"></i> Control Operativo
                     </a>
-                    <a href="../index.html#servicios" class="other-service-link next">
+                    <a href="apoyo-logistico.html" class="other-service-link next">
                         Apoyo Logístico <i class="fas fa-arrow-right"></i>
                     </a>
                 </div>
@@ -466,5 +672,6 @@
     </aside>
 
 <script src="../script.js" defer></script>
+<script src="../servicio.js?v=1" defer></script>
 </body>
 </html>

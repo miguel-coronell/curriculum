@@ -27,6 +27,13 @@
         setTimeout(() => msg.focus({ preventScroll: true }), 700);
     }));
 
+    // Llegada desde una página de servicio (?servicio=...): asunto prellenado
+    const fromSvc = new URLSearchParams(location.search).get('servicio');
+    if (fromSvc) {
+        subject.value = 'Consulta: ' + fromSvc;
+        const c = document.querySelector('.topic-chip[data-topic^="Consultoría"]'); if (c) c.classList.add('active');
+    }
+
     // Contador de caracteres
     const now = $('charNow');
     msg.addEventListener('input', () => { now.textContent = msg.value.length; });

@@ -17,7 +17,9 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="../style.css?v=10">
-    <link rel="stylesheet" href="../theme-logistica.css?v=10">
+    <link rel="stylesheet" href="../theme-logistica.css?v=12">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Apoyo Logístico", "provider": {"@type": "Person", "name": "Miguel Carrasquilla", "jobTitle": "Especialista en Logística", "address": {"@type": "PostalAddress", "addressLocality": "Mendoza", "addressCountry": "AR"}}, "serviceType": "Logística", "areaServed": "Argentina"}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuándo conviene sumar apoyo logístico?", "acceptedAnswer": {"@type": "Answer", "text": "Ante picos de demanda, ausencias de personal, campañas, cierres de mes, auditorías o cambios de sistema, es decir, cuando la operación necesita más manos o más criterio por un tiempo."}}, {"@type": "Question", "name": "¿Cómo se trabaja?", "acceptedAnswer": {"@type": "Answer", "text": "Codo a codo con el equipo en planta. Las condiciones (modalidad, ubicación y duración) se definen según cada caso."}}, {"@type": "Question", "name": "¿Cuánto dura el apoyo?", "acceptedAnswer": {"@type": "Answer", "text": "Lo define la necesidad: desde unos pocos días durante un pico hasta un acompañamiento más extendido."}}, {"@type": "Question", "name": "¿Qué necesito aportar?", "acceptedAnswer": {"@type": "Answer", "text": "Acceso a la operación, el contexto del problema y un referente interno con quien coordinar."}}, {"@type": "Question", "name": "¿Queda algo documentado para el equipo?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Al cerrar se entrega un resumen de lo hecho, el estado final y recomendaciones para evitar que se repita."}}]}</script>
 </head>
 <body>
 
@@ -113,7 +115,7 @@
                 </p>
 
                 <div class="service-hero-cta" data-aos="fade-up">
-                    <a href="../index.html#contacto" class="btn-primary">
+                    <a href="../index.html?servicio=Apoyo%20Log%C3%ADstico#contacto" class="btn-primary">
                         <i class="fas fa-envelope"></i> Contactar ahora
                     </a>
                     <a href="../index.html#servicios" class="btn-secondary">
@@ -138,8 +140,51 @@
             </div>
         </section>
 
+                <!-- ÍNDICE DE LA PÁGINA -->
+        <nav class="svc-toc" aria-label="Contenido de la página">
+            <div class="container svc-toc-inner">
+                <a href="#problemas" class="toc-chip">Problemas</a>
+                <a href="#alcance" class="toc-chip">Alcance</a>
+                <a href="#entregables" class="toc-chip">Entregables</a>
+                <a href="#metodologia" class="toc-chip">Método</a>
+                <a href="#antes-despues" class="toc-chip">Antes y después</a>
+                <a href="#kpis" class="toc-chip">Indicadores</a>
+                <a href="#faq" class="toc-chip">Preguntas</a>
+            </div>
+        </nav>
+
+        <!-- PROBLEMAS -->
+        <section class="service-block " id="problemas">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Cuándo lo necesitás</span>
+                    <h2 class="section-title">¿Te suena familiar?</h2>
+                    <div class="underline-accent"></div>
+                    <p class="section-intro-text">Estas son las situaciones más comunes que llevan a pedir este servicio, y cómo las resuelvo.</p>
+                </div>
+                <div class="pain-grid">
+                    <div class="pain-card" data-aos="fade-up">
+                        <div class="pain-problem"><i class="fas fa-arrow-trend-up"></i><span class="pain-tag">Te pasa que…</span><h3>Picos de demanda que desbordan al equipo</h3></div>
+                        <div class="pain-solution"><span class="pain-tag ok"><i class="fas fa-circle-check"></i> Cómo lo resuelvo</span><p>Refuerzo presencial y reorganización de prioridades y recursos en el momento.</p></div>
+                    </div>
+                    <div class="pain-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="pain-problem"><i class="fas fa-user-minus"></i><span class="pain-tag">Te pasa que…</span><h3>Ausencias de personal clave</h3></div>
+                        <div class="pain-solution"><span class="pain-tag ok"><i class="fas fa-circle-check"></i> Cómo lo resuelvo</span><p>Cobertura de tareas críticas y reasignación del trabajo para que la operación no se detenga.</p></div>
+                    </div>
+                    <div class="pain-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="pain-problem"><i class="fas fa-circle-exclamation"></i><span class="pain-tag">Te pasa que…</span><h3>Fallas de proceso en plena operación</h3></div>
+                        <div class="pain-solution"><span class="pain-tag ok"><i class="fas fa-circle-check"></i> Cómo lo resuelvo</span><p>Diagnóstico rápido de la causa y aplicación de soluciones prácticas.</p></div>
+                    </div>
+                    <div class="pain-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="pain-problem"><i class="fas fa-calendar-check"></i><span class="pain-tag">Te pasa que…</span><h3>Campañas y cierres de mes con alta carga</h3></div>
+                        <div class="pain-solution"><span class="pain-tag ok"><i class="fas fa-circle-check"></i> Cómo lo resuelvo</span><p>Acompañamiento en planta durante los momentos de mayor exigencia.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- QUÉ INCLUYE -->
-        <section class="service-block">
+        <section class="service-block" id="alcance">
             <div class="container">
                 <div class="section-header-group">
                     <span class="section-subtitle">Alcance</span>
@@ -202,8 +247,42 @@
             </div>
         </section>
 
+                <!-- ENTREGABLES -->
+        <section class="service-block " id="entregables">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Entregables</span>
+                    <h2 class="section-title">Qué te llevás al terminar</h2>
+                    <div class="underline-accent"></div>
+                    <p class="section-intro-text">Resultados concretos y tangibles, no solo recomendaciones.</p>
+                </div>
+                <div class="deliv-layout">
+                    <div class="deliv-col">
+                        <h3 class="sub-h"><i class="fas fa-box-open"></i> Lo que recibís</h3>
+                        <ol class="deliv-list">
+                        <li data-aos="fade-up"><span class="deliv-n">01</span><div><h3>Diagnóstico rápido de la contingencia</h3><p>Qué pasó, qué impacto tiene y qué es lo urgente.</p></div></li>
+                        <li data-aos="fade-up" data-aos-delay="100"><span class="deliv-n">02</span><div><h3>Plan de acción inmediato</h3><p>Prioridades, responsables y tiempos para resolver.</p></div></li>
+                        <li data-aos="fade-up"><span class="deliv-n">03</span><div><h3>Reorganización temporal de recursos</h3><p>Turnos y tareas reasignados según la nueva situación.</p></div></li>
+                        <li data-aos="fade-up" data-aos-delay="100"><span class="deliv-n">04</span><div><h3>Refuerzo presencial del equipo</h3><p>Trabajo codo a codo en planta mientras dure el pico.</p></div></li>
+                        <li data-aos="fade-up"><span class="deliv-n">05</span><div><h3>Informe de estado a la gerencia</h3><p>Estado real de la contingencia y de las acciones en curso.</p></div></li>
+                        <li data-aos="fade-up" data-aos-delay="100"><span class="deliv-n">06</span><div><h3>Recomendaciones de prevención</h3><p>Cambios para evitar que el problema se repita.</p></div></li>
+                        </ol>
+                    </div>
+                    <aside class="aud-col" data-aos="fade-left">
+                        <h3 class="sub-h"><i class="fas fa-bullseye"></i> ¿Para quién es?</h3>
+                        <div class="aud-list">
+                        <div class="aud-card"><i class="fas fa-snowflake"></i><div><strong>Operaciones con estacionalidad</strong><span>Campañas y picos que superan la dotación habitual.</span></div></div>
+                        <div class="aud-card"><i class="fas fa-user-plus"></i><div><strong>Empresas que necesitan refuerzo temporal</strong><span>Por ausencias, bajas o crecimiento repentino.</span></div></div>
+                        <div class="aud-card"><i class="fas fa-truck-moving"></i><div><strong>Depósitos en mudanza o cambio de sistema</strong><span>Donde la operación debe seguir andando.</span></div></div>
+                        <div class="aud-card"><i class="fas fa-user-tie"></i><div><strong>Gerencias que buscan un refuerzo confiable</strong><span>Que se adapte rápido y comunique con claridad.</span></div></div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
         <!-- CÓMO TRABAJO -->
-        <section class="service-block">
+        <section class="service-block" id="metodologia">
             <div class="container">
                 <div class="section-header-group">
                     <span class="section-subtitle">Metodología</span>
@@ -289,8 +368,48 @@
             </div>
         </section>
 
+                <!-- ANTES-DESPUES -->
+        <section class="service-block " id="antes-despues">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Antes y después</span>
+                    <h2 class="section-title">El cambio que vas a notar</h2>
+                    <div class="underline-accent"></div>
+                    <p class="section-intro-text">Una comparación simple de cómo cambia la operación.</p>
+                </div>
+                <div class="cmp-wrap">
+                    <div class="cmp-head"><span class="bad">Sin este servicio</span><span class="good">Con este servicio</span></div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>Apagar incendios sin método</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>Diagnóstico rápido y prioridades claras</span></div>
+                    </div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>Equipo desbordado</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>Refuerzo y tareas reorganizadas</span></div>
+                    </div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>Gerencia sin información</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>Estado real comunicado a tiempo</span></div>
+                    </div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>El problema se repite cada temporada</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>Causa identificada y acciones preventivas</span></div>
+                    </div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>La contingencia frena el día a día</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>Contingencia resuelta sin perder el foco en la operación</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- BENEFICIOS -->
-        <section class="service-block">
+        <section class="service-block" id="beneficios">
             <div class="container">
                 <div class="section-header-group text-center">
                     <span class="section-subtitle">Resultados</span>
@@ -320,8 +439,66 @@
             </div>
         </section>
 
+                <!-- KPIS -->
+        <section class="service-block " id="kpis">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Medición</span>
+                    <h2 class="section-title">Indicadores que seguimos</h2>
+                    <div class="underline-accent"></div>
+                    <p class="section-intro-text">Lo que no se mide no se mejora. Estos son los indicadores clave de este servicio y cómo se calculan.</p>
+                </div>
+                <div class="kpidef-grid">
+                    <div class="kpidef" data-aos="fade-up">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Tiempo de resolución</h3></div>
+                        <code>Tiempo entre la detección y el cierre de la contingencia</code>
+                        <p>Qué tan rápido se vuelve a la normalidad.</p>
+                    </div>
+                    <div class="kpidef" data-aos="fade-up" data-aos-delay="100">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Pedidos atrasados (backlog)</h3></div>
+                        <code>Pedidos pendientes fuera de plazo</code>
+                        <p>Cuánta carga acumulada deja el problema.</p>
+                    </div>
+                    <div class="kpidef" data-aos="fade-up" data-aos-delay="200">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Cumplimiento durante el pico</h3></div>
+                        <code>Trabajo realizado ÷ trabajo planificado × 100</code>
+                        <p>Qué tanto se sostiene el servicio cuando hay presión.</p>
+                    </div>
+                    <div class="kpidef" data-aos="fade-up">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Reincidencia</h3></div>
+                        <code>Contingencias repetidas ÷ contingencias totales × 100</code>
+                        <p>Si la causa de fondo realmente se corrigió.</p>
+                    </div>
+                    <div class="kpidef" data-aos="fade-up" data-aos-delay="100">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Nivel de servicio (OTIF)</h3></div>
+                        <code>Pedidos a tiempo y completos ÷ pedidos totales × 100</code>
+                        <p>Cómo se ve afectado el cliente durante el período.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESPALDO -->
+        <section class="service-block " id="respaldo">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Trayectoria</span>
+                    <h2 class="section-title">Experiencia que lo respalda</h2>
+                    <div class="underline-accent"></div>
+                </div>
+                <div class="proof-card" data-aos="fade-up">
+                    <div class="proof-main">
+                        <span class="proof-badge"><i class="fas fa-medal"></i> Respaldo en experiencia real</span>
+                        <h3>No es teoría: lo apliqué en operaciones reales</h3>
+                        <ul><li><i class="fas fa-circle-check"></i><span>Liderazgo de equipos de hasta 20 colaboradores distribuidos en múltiples almacenes.</span></li><li><i class="fas fa-circle-check"></i><span>Operaciones sostenidas en cinco departamentos de Colombia, con gestión de entre 120 y 400 despachos mensuales.</span></li><li><i class="fas fa-circle-check"></i><span>Adaptabilidad a entornos dinámicos y de alta exigencia en cada puesto de la trayectoria.</span></li></ul>
+                    </div>
+                    <a href="../index.html#experiencia" class="proof-link">Ver mi trayectoria completa <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
         <!-- HERRAMIENTAS Y METODOLOGÍAS -->
-        <section class="service-block">
+        <section class="service-block" id="herramientas">
             <div class="container">
                 <div class="section-header-group">
                     <span class="section-subtitle">Herramientas</span>
@@ -344,6 +521,24 @@
             </div>
         </section>
 
+                <!-- FAQ -->
+        <section class="service-block " id="faq">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Preguntas frecuentes</span>
+                    <h2 class="section-title">Dudas habituales sobre este servicio</h2>
+                    <div class="underline-accent"></div>
+                </div>
+                <div class="sfaq-list">
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Cuándo conviene sumar apoyo logístico?</span><i class="fas fa-plus"></i></summary><p>Ante picos de demanda, ausencias de personal, campañas, cierres de mes, auditorías o cambios de sistema, es decir, cuando la operación necesita más manos o más criterio por un tiempo.</p></details>
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Cómo se trabaja?</span><i class="fas fa-plus"></i></summary><p>Codo a codo con el equipo en planta. Las condiciones (modalidad, ubicación y duración) se definen según cada caso.</p></details>
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Cuánto dura el apoyo?</span><i class="fas fa-plus"></i></summary><p>Lo define la necesidad: desde unos pocos días durante un pico hasta un acompañamiento más extendido.</p></details>
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Qué necesito aportar?</span><i class="fas fa-plus"></i></summary><p>Acceso a la operación, el contexto del problema y un referente interno con quien coordinar.</p></details>
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Queda algo documentado para el equipo?</span><i class="fas fa-plus"></i></summary><p>Sí. Al cerrar se entrega un resumen de lo hecho, el estado final y recomendaciones para evitar que se repita.</p></details>
+                </div>
+            </div>
+        </section>
+
         <!-- CTA FINAL -->
         <section class="service-block">
             <div class="container">
@@ -352,9 +547,20 @@
                         <h3>¿Tenés una contingencia operativa en curso?</h3>
                         <p>Conversemos sobre cómo puedo sumarme a resolverla junto a tu equipo.</p>
                     </div>
-                    <a href="../index.html#contacto" class="btn-primary">
+                    <a href="../index.html?servicio=Apoyo%20Log%C3%ADstico#contacto" class="btn-primary">
                         <i class="fas fa-envelope"></i> Escribime ahora
                     </a>
+                </div>
+
+                                <div class="rel-block">
+                    <h3 class="sub-h"><i class="fas fa-layer-group"></i> Otros servicios que pueden interesarte</h3>
+                    <div class="rel-grid">
+                    <a href="gestion-inventarios.html" class="rel-card"><span class="rel-ic"><i class="fas fa-barcode"></i></span><div><strong>Gestión de Inventarios</strong><small>Control de stock y trazabilidad</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    <a href="recepcion-despacho.html" class="rel-card"><span class="rel-ic"><i class="fas fa-truck-ramp-box"></i></span><div><strong>Recepción y Despacho</strong><small>Entradas, salidas y OTIF</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    <a href="gestion-bodegas.html" class="rel-card"><span class="rel-ic"><i class="fas fa-warehouse"></i></span><div><strong>Gestión de Bodegas</strong><small>Layout, zonificación y espacio</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    <a href="control-operativo.html" class="rel-card"><span class="rel-ic"><i class="fas fa-clipboard-check"></i></span><div><strong>Control Operativo</strong><small>KPIs, turnos y equipos</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    <a href="optimizacion-procesos.html" class="rel-card"><span class="rel-ic"><i class="fas fa-arrows-spin"></i></span><div><strong>Optimización de Procesos</strong><small>Lean, SOP y mejora continua</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    </div>
                 </div>
 
                 <div class="other-services-nav">
@@ -466,5 +672,6 @@
     </aside>
 
 <script src="../script.js" defer></script>
+<script src="../servicio.js?v=1" defer></script>
 </body>
 </html>

@@ -17,7 +17,9 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="../style.css?v=10">
-    <link rel="stylesheet" href="../theme-logistica.css?v=10">
+    <link rel="stylesheet" href="../theme-logistica.css?v=12">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Gestión de Inventarios", "provider": {"@type": "Person", "name": "Miguel Carrasquilla", "jobTitle": "Especialista en Logística", "address": {"@type": "PostalAddress", "addressLocality": "Mendoza", "addressCountry": "AR"}}, "serviceType": "Logística", "areaServed": "Argentina"}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Hay que frenar el depósito para hacer el inventario?", "acceptedAnswer": {"@type": "Answer", "text": "No necesariamente. Los conteos cíclicos se planifican por zona o categoría para minimizar el impacto en la operación, y el inventario general se coordina en las ventanas de menor actividad."}}, {"@type": "Question", "name": "¿Qué diferencia hay entre inventario cíclico y general?", "acceptedAnswer": {"@type": "Answer", "text": "El general cuenta todo en una fecha puntual. El cíclico cuenta porciones del stock de forma continua, lo que permite detectar desvíos antes y sostener la exactitud durante todo el año."}}, {"@type": "Question", "name": "¿Necesito un WMS para empezar?", "acceptedAnswer": {"@type": "Answer", "text": "No. Se puede empezar con una planilla bien diseñada y códigos de barras, y evolucionar hacia un WMS o ERP cuando el volumen lo justifique. Si ya tenés sistema, trabajo sobre él (por ejemplo, Oracle Inventory)."}}, {"@type": "Question", "name": "¿Qué pasa si aparecen diferencias grandes?", "acceptedAnswer": {"@type": "Answer", "text": "Se documentan, se investiga la causa (errores de registro, de recepción, de despacho o mermas) y se corrige el proceso que las origina, no solo el número final."}}, {"@type": "Question", "name": "¿Qué necesito para empezar?", "acceptedAnswer": {"@type": "Answer", "text": "Un listado de ítems o ubicaciones (aunque sea en una planilla) y acceso al depósito para el diagnóstico. El resto lo definimos juntos."}}]}</script>
 </head>
 <body>
 
@@ -113,7 +115,7 @@
                 </p>
 
                 <div class="service-hero-cta" data-aos="fade-up">
-                    <a href="../index.html#contacto" class="btn-primary">
+                    <a href="../index.html?servicio=Gesti%C3%B3n%20de%20Inventarios#contacto" class="btn-primary">
                         <i class="fas fa-envelope"></i> Contactar ahora
                     </a>
                     <a href="../index.html#servicios" class="btn-secondary">
@@ -138,8 +140,51 @@
             </div>
         </section>
 
+                <!-- ÍNDICE DE LA PÁGINA -->
+        <nav class="svc-toc" aria-label="Contenido de la página">
+            <div class="container svc-toc-inner">
+                <a href="#problemas" class="toc-chip">Problemas</a>
+                <a href="#alcance" class="toc-chip">Alcance</a>
+                <a href="#entregables" class="toc-chip">Entregables</a>
+                <a href="#metodologia" class="toc-chip">Método</a>
+                <a href="#antes-despues" class="toc-chip">Antes y después</a>
+                <a href="#kpis" class="toc-chip">Indicadores</a>
+                <a href="#faq" class="toc-chip">Preguntas</a>
+            </div>
+        </nav>
+
+        <!-- PROBLEMAS -->
+        <section class="service-block " id="problemas">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Cuándo lo necesitás</span>
+                    <h2 class="section-title">¿Te suena familiar?</h2>
+                    <div class="underline-accent"></div>
+                    <p class="section-intro-text">Estas son las situaciones más comunes que llevan a pedir este servicio, y cómo las resuelvo.</p>
+                </div>
+                <div class="pain-grid">
+                    <div class="pain-card" data-aos="fade-up">
+                        <div class="pain-problem"><i class="fas fa-triangle-exclamation"></i><span class="pain-tag">Te pasa que…</span><h3>El sistema dice una cosa y el estante otra</h3></div>
+                        <div class="pain-solution"><span class="pain-tag ok"><i class="fas fa-circle-check"></i> Cómo lo resuelvo</span><p>Conciliación periódica entre stock físico y registrado, con la causa de cada diferencia.</p></div>
+                    </div>
+                    <div class="pain-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="pain-problem"><i class="fas fa-box-open"></i><span class="pain-tag">Te pasa que…</span><h3>Faltantes y sobrantes que aparecen recién en el inventario anual</h3></div>
+                        <div class="pain-solution"><span class="pain-tag ok"><i class="fas fa-circle-check"></i> Cómo lo resuelvo</span><p>Conteos cíclicos por zona o categoría que detectan desvíos a tiempo, sin parar la operación.</p></div>
+                    </div>
+                    <div class="pain-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="pain-problem"><i class="fas fa-hourglass-end"></i><span class="pain-tag">Te pasa que…</span><h3>Mercadería vencida o inmovilizada</h3></div>
+                        <div class="pain-solution"><span class="pain-tag ok"><i class="fas fa-circle-check"></i> Cómo lo resuelvo</span><p>Clasificación ABC/XYZ y criterios FIFO/FEFO para priorizar lo crítico y rotar lo que vence primero.</p></div>
+                    </div>
+                    <div class="pain-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="pain-problem"><i class="fas fa-file-circle-question"></i><span class="pain-tag">Te pasa que…</span><h3>Movimientos sin respaldo ni responsable</h3></div>
+                        <div class="pain-solution"><span class="pain-tag ok"><i class="fas fa-circle-check"></i> Cómo lo resuelvo</span><p>Kardex y control documental: cada ajuste con su soporte y su responsable.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- QUÉ INCLUYE -->
-        <section class="service-block">
+        <section class="service-block" id="alcance">
             <div class="container">
                 <div class="section-header-group">
                     <span class="section-subtitle">Alcance</span>
@@ -202,8 +247,42 @@
             </div>
         </section>
 
+                <!-- ENTREGABLES -->
+        <section class="service-block " id="entregables">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Entregables</span>
+                    <h2 class="section-title">Qué te llevás al terminar</h2>
+                    <div class="underline-accent"></div>
+                    <p class="section-intro-text">Resultados concretos y tangibles, no solo recomendaciones.</p>
+                </div>
+                <div class="deliv-layout">
+                    <div class="deliv-col">
+                        <h3 class="sub-h"><i class="fas fa-box-open"></i> Lo que recibís</h3>
+                        <ol class="deliv-list">
+                        <li data-aos="fade-up"><span class="deliv-n">01</span><div><h3>Diagnóstico del inventario</h3><p>Estado actual del stock, procesos y herramientas, con los puntos críticos priorizados.</p></div></li>
+                        <li data-aos="fade-up" data-aos-delay="100"><span class="deliv-n">02</span><div><h3>Clasificación ABC / XYZ</h3><p>Segmentación del catálogo por valor y rotación para saber dónde poner el foco.</p></div></li>
+                        <li data-aos="fade-up"><span class="deliv-n">03</span><div><h3>Plan de conteos cíclicos</h3><p>Calendario, zonas, responsables y criterios de cada conteo.</p></div></li>
+                        <li data-aos="fade-up" data-aos-delay="100"><span class="deliv-n">04</span><div><h3>Kardex y flujo documental</h3><p>Esquema de registro de entradas y salidas con su respaldo.</p></div></li>
+                        <li data-aos="fade-up"><span class="deliv-n">05</span><div><h3>Reportes de KPIs</h3><p>Exactitud de inventario, mermas y quiebres de stock en un formato claro.</p></div></li>
+                        <li data-aos="fade-up" data-aos-delay="100"><span class="deliv-n">06</span><div><h3>Capacitación del equipo</h3><p>Registro correcto de movimientos y uso de las herramientas de trazabilidad.</p></div></li>
+                        </ol>
+                    </div>
+                    <aside class="aud-col" data-aos="fade-left">
+                        <h3 class="sub-h"><i class="fas fa-bullseye"></i> ¿Para quién es?</h3>
+                        <div class="aud-list">
+                        <div class="aud-card"><i class="fas fa-warehouse"></i><div><strong>Depósitos y centros de distribución</strong><span>Con alto volumen de movimientos y muchos códigos.</span></div></div>
+                        <div class="aud-card"><i class="fas fa-store"></i><div><strong>Comercios y distribuidoras</strong><span>Con gran surtido y necesidad de saber qué hay realmente.</span></div></div>
+                        <div class="aud-card"><i class="fas fa-laptop-code"></i><div><strong>Empresas que implementan un WMS o ERP</strong><span>Que necesitan datos limpios antes de migrar.</span></div></div>
+                        <div class="aud-card"><i class="fas fa-clipboard-check"></i><div><strong>Operaciones con auditorías o cierres contables</strong><span>Que requieren respaldo documental de cada movimiento.</span></div></div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
         <!-- CÓMO TRABAJO -->
-        <section class="service-block">
+        <section class="service-block" id="metodologia">
             <div class="container">
                 <div class="section-header-group">
                     <span class="section-subtitle">Metodología</span>
@@ -289,8 +368,48 @@
             </div>
         </section>
 
+                <!-- ANTES-DESPUES -->
+        <section class="service-block " id="antes-despues">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Antes y después</span>
+                    <h2 class="section-title">El cambio que vas a notar</h2>
+                    <div class="underline-accent"></div>
+                    <p class="section-intro-text">Una comparación simple de cómo cambia la operación.</p>
+                </div>
+                <div class="cmp-wrap">
+                    <div class="cmp-head"><span class="bad">Sin este servicio</span><span class="good">Con este servicio</span></div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>Diferencias que se descubren una vez al año</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>Desvíos detectados y corregidos mes a mes</span></div>
+                    </div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>Un stock en sistema en el que nadie confía</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>Datos confiables para comprar, vender y planificar</span></div>
+                    </div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>Ajustes sin explicación ni documento</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>Cada ajuste con su respaldo y su responsable</span></div>
+                    </div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>Se controla todo con la misma intensidad</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>Más control donde está el valor y la rotación</span></div>
+                    </div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>Todo depende de la memoria de una persona</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>Procedimientos y registros que sostiene todo el equipo</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- BENEFICIOS -->
-        <section class="service-block">
+        <section class="service-block" id="beneficios">
             <div class="container">
                 <div class="section-header-group text-center">
                     <span class="section-subtitle">Resultados</span>
@@ -320,8 +439,66 @@
             </div>
         </section>
 
+                <!-- KPIS -->
+        <section class="service-block " id="kpis">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Medición</span>
+                    <h2 class="section-title">Indicadores que seguimos</h2>
+                    <div class="underline-accent"></div>
+                    <p class="section-intro-text">Lo que no se mide no se mejora. Estos son los indicadores clave de este servicio y cómo se calculan.</p>
+                </div>
+                <div class="kpidef-grid">
+                    <div class="kpidef" data-aos="fade-up">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Exactitud de inventario (IRA)</h3></div>
+                        <code>Ítems sin diferencia ÷ ítems contados × 100</code>
+                        <p>Qué tan confiable es el sistema respecto del stock físico.</p>
+                    </div>
+                    <div class="kpidef" data-aos="fade-up" data-aos-delay="100">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Merma</h3></div>
+                        <code>Valor de faltantes y vencidos ÷ valor del stock promedio × 100</code>
+                        <p>Cuánto se pierde por errores, daños o vencimientos.</p>
+                    </div>
+                    <div class="kpidef" data-aos="fade-up" data-aos-delay="200">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Rotación de inventario</h3></div>
+                        <code>Costo de ventas ÷ inventario promedio</code>
+                        <p>Qué tan rápido se mueve el stock y cuánto capital queda inmovilizado.</p>
+                    </div>
+                    <div class="kpidef" data-aos="fade-up">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Cobertura de stock</h3></div>
+                        <code>Stock actual ÷ consumo diario promedio</code>
+                        <p>Cuántos días de operación cubre lo que hay disponible.</p>
+                    </div>
+                    <div class="kpidef" data-aos="fade-up" data-aos-delay="100">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Quiebres de stock</h3></div>
+                        <code>Líneas sin stock ÷ líneas solicitadas × 100</code>
+                        <p>Con qué frecuencia no se puede atender un pedido por falta de producto.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESPALDO -->
+        <section class="service-block " id="respaldo">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Trayectoria</span>
+                    <h2 class="section-title">Experiencia que lo respalda</h2>
+                    <div class="underline-accent"></div>
+                </div>
+                <div class="proof-card" data-aos="fade-up">
+                    <div class="proof-main">
+                        <span class="proof-badge"><i class="fas fa-medal"></i> Respaldo en experiencia real</span>
+                        <h3>No es teoría: lo apliqué en operaciones reales</h3>
+                        <ul><li><i class="fas fa-circle-check"></i><span>Auditorías y conciliaciones periódicas de stock con Oracle Inventory como Jefe Regional de Almacén e Inventarios (Directv / Redes Inteligentes S.A.S.).</span></li><li><i class="fas fa-circle-check"></i><span>Reducción de incidencias de registro y codificación mediante controles internos y seguimiento documental.</span></li><li><i class="fas fa-circle-check"></i><span>Coordinación de operaciones en cinco departamentos de Colombia, con equipos de hasta 20 colaboradores.</span></li></ul>
+                    </div>
+                    <a href="../index.html#experiencia" class="proof-link">Ver mi trayectoria completa <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
         <!-- HERRAMIENTAS Y METODOLOGÍAS -->
-        <section class="service-block">
+        <section class="service-block" id="herramientas">
             <div class="container">
                 <div class="section-header-group">
                     <span class="section-subtitle">Herramientas</span>
@@ -344,6 +521,24 @@
             </div>
         </section>
 
+                <!-- FAQ -->
+        <section class="service-block " id="faq">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Preguntas frecuentes</span>
+                    <h2 class="section-title">Dudas habituales sobre este servicio</h2>
+                    <div class="underline-accent"></div>
+                </div>
+                <div class="sfaq-list">
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Hay que frenar el depósito para hacer el inventario?</span><i class="fas fa-plus"></i></summary><p>No necesariamente. Los conteos cíclicos se planifican por zona o categoría para minimizar el impacto en la operación, y el inventario general se coordina en las ventanas de menor actividad.</p></details>
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Qué diferencia hay entre inventario cíclico y general?</span><i class="fas fa-plus"></i></summary><p>El general cuenta todo en una fecha puntual. El cíclico cuenta porciones del stock de forma continua, lo que permite detectar desvíos antes y sostener la exactitud durante todo el año.</p></details>
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Necesito un WMS para empezar?</span><i class="fas fa-plus"></i></summary><p>No. Se puede empezar con una planilla bien diseñada y códigos de barras, y evolucionar hacia un WMS o ERP cuando el volumen lo justifique. Si ya tenés sistema, trabajo sobre él (por ejemplo, Oracle Inventory).</p></details>
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Qué pasa si aparecen diferencias grandes?</span><i class="fas fa-plus"></i></summary><p>Se documentan, se investiga la causa (errores de registro, de recepción, de despacho o mermas) y se corrige el proceso que las origina, no solo el número final.</p></details>
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Qué necesito para empezar?</span><i class="fas fa-plus"></i></summary><p>Un listado de ítems o ubicaciones (aunque sea en una planilla) y acceso al depósito para el diagnóstico. El resto lo definimos juntos.</p></details>
+                </div>
+            </div>
+        </section>
+
         <!-- CTA FINAL -->
         <section class="service-block">
             <div class="container">
@@ -352,16 +547,27 @@
                         <h3>¿Necesitás poner en orden tu inventario?</h3>
                         <p>Conversemos sobre el estado actual de tu stock y cómo puedo ayudarte a controlarlo.</p>
                     </div>
-                    <a href="../index.html#contacto" class="btn-primary">
+                    <a href="../index.html?servicio=Gesti%C3%B3n%20de%20Inventarios#contacto" class="btn-primary">
                         <i class="fas fa-envelope"></i> Escribime ahora
                     </a>
                 </div>
 
+                                <div class="rel-block">
+                    <h3 class="sub-h"><i class="fas fa-layer-group"></i> Otros servicios que pueden interesarte</h3>
+                    <div class="rel-grid">
+                    <a href="recepcion-despacho.html" class="rel-card"><span class="rel-ic"><i class="fas fa-truck-ramp-box"></i></span><div><strong>Recepción y Despacho</strong><small>Entradas, salidas y OTIF</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    <a href="gestion-bodegas.html" class="rel-card"><span class="rel-ic"><i class="fas fa-warehouse"></i></span><div><strong>Gestión de Bodegas</strong><small>Layout, zonificación y espacio</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    <a href="control-operativo.html" class="rel-card"><span class="rel-ic"><i class="fas fa-clipboard-check"></i></span><div><strong>Control Operativo</strong><small>KPIs, turnos y equipos</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    <a href="optimizacion-procesos.html" class="rel-card"><span class="rel-ic"><i class="fas fa-arrows-spin"></i></span><div><strong>Optimización de Procesos</strong><small>Lean, SOP y mejora continua</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    <a href="apoyo-logistico.html" class="rel-card"><span class="rel-ic"><i class="fas fa-handshake-angle"></i></span><div><strong>Apoyo Logístico</strong><small>Contingencias y refuerzo en planta</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    </div>
+                </div>
+
                 <div class="other-services-nav">
-                    <a href="../index.html#servicios" class="other-service-link">
-                        <i class="fas fa-arrow-left"></i> Ver todos los servicios
+                    <a href="apoyo-logistico.html" class="other-service-link">
+                        <i class="fas fa-arrow-left"></i> Apoyo Logístico
                     </a>
-                    <a href="../index.html#servicios" class="other-service-link next">
+                    <a href="recepcion-despacho.html" class="other-service-link next">
                         Recepción y Despacho <i class="fas fa-arrow-right"></i>
                     </a>
                 </div>
@@ -466,5 +672,6 @@
     </aside>
 
 <script src="../script.js" defer></script>
+<script src="../servicio.js?v=1" defer></script>
 </body>
 </html>

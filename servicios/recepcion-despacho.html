@@ -17,7 +17,9 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="../style.css?v=10">
-    <link rel="stylesheet" href="../theme-logistica.css?v=10">
+    <link rel="stylesheet" href="../theme-logistica.css?v=12">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Recepción y Despacho", "provider": {"@type": "Person", "name": "Miguel Carrasquilla", "jobTitle": "Especialista en Logística", "address": {"@type": "PostalAddress", "addressLocality": "Mendoza", "addressCountry": "AR"}}, "serviceType": "Logística", "areaServed": "Argentina"}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué significa OTIF?", "acceptedAnswer": {"@type": "Answer", "text": "Son las siglas de On Time In Full: el porcentaje de pedidos entregados en la fecha comprometida y con la totalidad de lo pedido."}}, {"@type": "Question", "name": "¿Cómo se reducen los errores de picking?", "acceptedAnswer": {"@type": "Answer", "text": "Con ubicaciones claras, preparación ordenada por ruta, verificación antes de cerrar cada pedido y análisis de los errores que se repiten."}}, {"@type": "Question", "name": "¿Trabajás con los transportistas?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Coordino horarios de carga y descarga, documentación y novedades con choferes y empresas de transporte para que se cumpla lo acordado."}}, {"@type": "Question", "name": "¿Qué se hace ante un faltante detectado en la recepción?", "acceptedAnswer": {"@type": "Answer", "text": "Se documenta en el momento (remito, conteo, fotos si corresponde), se informa al proveedor o transportista y se registra para el reclamo. La idea es no aceptar mercadería sin dejar constancia."}}, {"@type": "Question", "name": "¿Sirve para un depósito pequeño?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. El enfoque se adapta a la escala: lo importante es tener un flujo definido y medible, no un sistema grande."}}]}</script>
 </head>
 <body>
 
@@ -114,7 +116,7 @@
                 </p>
 
                 <div class="service-hero-cta" data-aos="fade-up">
-                    <a href="../index.html#contacto" class="btn-primary">
+                    <a href="../index.html?servicio=Recepci%C3%B3n%20y%20Despacho#contacto" class="btn-primary">
                         <i class="fas fa-envelope"></i> Contactar ahora
                     </a>
                     <a href="../index.html#servicios" class="btn-secondary">
@@ -139,8 +141,51 @@
             </div>
         </section>
 
+                <!-- ÍNDICE DE LA PÁGINA -->
+        <nav class="svc-toc" aria-label="Contenido de la página">
+            <div class="container svc-toc-inner">
+                <a href="#problemas" class="toc-chip">Problemas</a>
+                <a href="#alcance" class="toc-chip">Alcance</a>
+                <a href="#entregables" class="toc-chip">Entregables</a>
+                <a href="#metodologia" class="toc-chip">Método</a>
+                <a href="#antes-despues" class="toc-chip">Antes y después</a>
+                <a href="#kpis" class="toc-chip">Indicadores</a>
+                <a href="#faq" class="toc-chip">Preguntas</a>
+            </div>
+        </nav>
+
+        <!-- PROBLEMAS -->
+        <section class="service-block " id="problemas">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Cuándo lo necesitás</span>
+                    <h2 class="section-title">¿Te suena familiar?</h2>
+                    <div class="underline-accent"></div>
+                    <p class="section-intro-text">Estas son las situaciones más comunes que llevan a pedir este servicio, y cómo las resuelvo.</p>
+                </div>
+                <div class="pain-grid">
+                    <div class="pain-card" data-aos="fade-up">
+                        <div class="pain-problem"><i class="fas fa-truck-ramp-box"></i><span class="pain-tag">Te pasa que…</span><h3>Camiones esperando para descargar</h3></div>
+                        <div class="pain-solution"><span class="pain-tag ok"><i class="fas fa-circle-check"></i> Cómo lo resuelvo</span><p>Planificación de turnos de descarga y asignación de andenes según la carga prevista.</p></div>
+                    </div>
+                    <div class="pain-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="pain-problem"><i class="fas fa-file-circle-exclamation"></i><span class="pain-tag">Te pasa que…</span><h3>Diferencias entre lo remitido y lo recibido que se detectan tarde</h3></div>
+                        <div class="pain-solution"><span class="pain-tag ok"><i class="fas fa-circle-check"></i> Cómo lo resuelvo</span><p>Auditoría de remitos y verificación física en el momento de la recepción.</p></div>
+                    </div>
+                    <div class="pain-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="pain-problem"><i class="fas fa-clock"></i><span class="pain-tag">Te pasa que…</span><h3>Pedidos que salen tarde o incompletos</h3></div>
+                        <div class="pain-solution"><span class="pain-tag ok"><i class="fas fa-circle-check"></i> Cómo lo resuelvo</span><p>Priorización del armado por ruta y fecha, con seguimiento del OTIF y de sus causas de incumplimiento.</p></div>
+                    </div>
+                    <div class="pain-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="pain-problem"><i class="fas fa-people-arrows"></i><span class="pain-tag">Te pasa que…</span><h3>Reclamos sin trazabilidad</h3></div>
+                        <div class="pain-solution"><span class="pain-tag ok"><i class="fas fa-circle-check"></i> Cómo lo resuelvo</span><p>Registro de novedades y reclamos, con su resolución y su responsable.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- QUÉ INCLUYE -->
-        <section class="service-block">
+        <section class="service-block" id="alcance">
             <div class="container">
                 <div class="section-header-group">
                     <span class="section-subtitle">Alcance</span>
@@ -203,8 +248,42 @@
             </div>
         </section>
 
+                <!-- ENTREGABLES -->
+        <section class="service-block " id="entregables">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Entregables</span>
+                    <h2 class="section-title">Qué te llevás al terminar</h2>
+                    <div class="underline-accent"></div>
+                    <p class="section-intro-text">Resultados concretos y tangibles, no solo recomendaciones.</p>
+                </div>
+                <div class="deliv-layout">
+                    <div class="deliv-col">
+                        <h3 class="sub-h"><i class="fas fa-box-open"></i> Lo que recibís</h3>
+                        <ol class="deliv-list">
+                        <li data-aos="fade-up"><span class="deliv-n">01</span><div><h3>Esquema de recepción</h3><p>Turnos de descarga, andenes y roles del equipo definidos.</p></div></li>
+                        <li data-aos="fade-up" data-aos-delay="100"><span class="deliv-n">02</span><div><h3>Procedimiento de control de remitos</h3><p>Verificación de lo recibido contra lo facturado o remitido, con registro de diferencias.</p></div></li>
+                        <li data-aos="fade-up"><span class="deliv-n">03</span><div><h3>Flujo de preparación de pedidos</h3><p>Picking y packing ordenados por prioridad y ruta de entrega.</p></div></li>
+                        <li data-aos="fade-up" data-aos-delay="100"><span class="deliv-n">04</span><div><h3>Protocolo con transporte</h3><p>Horarios de carga y descarga y documentación acordados con transportistas.</p></div></li>
+                        <li data-aos="fade-up"><span class="deliv-n">05</span><div><h3>Reporte de OTIF</h3><p>Entregas a tiempo y completas, con análisis de las causas de incumplimiento.</p></div></li>
+                        <li data-aos="fade-up" data-aos-delay="100"><span class="deliv-n">06</span><div><h3>Registro de novedades y reclamos</h3><p>Un único lugar donde queda cada incidencia y cómo se resolvió.</p></div></li>
+                        </ol>
+                    </div>
+                    <aside class="aud-col" data-aos="fade-left">
+                        <h3 class="sub-h"><i class="fas fa-bullseye"></i> ¿Para quién es?</h3>
+                        <div class="aud-list">
+                        <div class="aud-card"><i class="fas fa-truck"></i><div><strong>Distribuidoras y operadores logísticos</strong><span>Con muchas entradas y salidas por día.</span></div></div>
+                        <div class="aud-card"><i class="fas fa-boxes-packing"></i><div><strong>Comercios y e-commerce</strong><span>Con alto volumen de pedidos y plazos exigentes.</span></div></div>
+                        <div class="aud-card"><i class="fas fa-industry"></i><div><strong>Industrias</strong><span>Que reciben insumos y despachan producto terminado.</span></div></div>
+                        <div class="aud-card"><i class="fas fa-route"></i><div><strong>Depósitos con varios transportistas</strong><span>Que necesitan coordinar horarios y documentación.</span></div></div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
         <!-- CÓMO TRABAJO -->
-        <section class="service-block">
+        <section class="service-block" id="metodologia">
             <div class="container">
                 <div class="section-header-group">
                     <span class="section-subtitle">Metodología</span>
@@ -290,8 +369,48 @@
             </div>
         </section>
 
+                <!-- ANTES-DESPUES -->
+        <section class="service-block " id="antes-despues">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Antes y después</span>
+                    <h2 class="section-title">El cambio que vas a notar</h2>
+                    <div class="underline-accent"></div>
+                    <p class="section-intro-text">Una comparación simple de cómo cambia la operación.</p>
+                </div>
+                <div class="cmp-wrap">
+                    <div class="cmp-head"><span class="bad">Sin este servicio</span><span class="good">Con este servicio</span></div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>Descargas improvisadas, sin turnos</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>Turnos y andenes planificados según la carga prevista</span></div>
+                    </div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>Faltantes y daños descubiertos cuando ya no se puede reclamar</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>Diferencias detectadas en el momento, con evidencia</span></div>
+                    </div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>Pedidos armados sin un criterio claro de prioridad</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>Prioridad por ruta y fecha de entrega</span></div>
+                    </div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>Se mide cuando el cliente se queja</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>OTIF medido y analizado por causa</span></div>
+                    </div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>Información dispersa en llamados y papeles</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>Un registro único de novedades y reclamos</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- BENEFICIOS -->
-        <section class="service-block">
+        <section class="service-block" id="beneficios">
             <div class="container">
                 <div class="section-header-group text-center">
                     <span class="section-subtitle">Resultados</span>
@@ -321,8 +440,66 @@
             </div>
         </section>
 
+                <!-- KPIS -->
+        <section class="service-block " id="kpis">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Medición</span>
+                    <h2 class="section-title">Indicadores que seguimos</h2>
+                    <div class="underline-accent"></div>
+                    <p class="section-intro-text">Lo que no se mide no se mejora. Estos son los indicadores clave de este servicio y cómo se calculan.</p>
+                </div>
+                <div class="kpidef-grid">
+                    <div class="kpidef" data-aos="fade-up">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>OTIF</h3></div>
+                        <code>Pedidos entregados a tiempo y completos ÷ pedidos totales × 100</code>
+                        <p>Qué porcentaje de entregas cumple la fecha y la cantidad comprometidas.</p>
+                    </div>
+                    <div class="kpidef" data-aos="fade-up" data-aos-delay="100">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Tiempo de descarga</h3></div>
+                        <code>Hora de ingreso al sistema − hora de arribo (promedio)</code>
+                        <p>Cuánto tarda la mercadería en estar disponible desde que llega el camión.</p>
+                    </div>
+                    <div class="kpidef" data-aos="fade-up" data-aos-delay="200">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Exactitud de recepción</h3></div>
+                        <code>Recepciones sin diferencias ÷ recepciones totales × 100</code>
+                        <p>Cuántas veces lo recibido coincide con lo remitido.</p>
+                    </div>
+                    <div class="kpidef" data-aos="fade-up">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Exactitud de picking</h3></div>
+                        <code>Líneas preparadas sin error ÷ líneas totales × 100</code>
+                        <p>Qué tan bien se arman los pedidos a la primera.</p>
+                    </div>
+                    <div class="kpidef" data-aos="fade-up" data-aos-delay="100">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Despachos en fecha</h3></div>
+                        <code>Despachos realizados en la fecha comprometida ÷ total × 100</code>
+                        <p>Qué tan puntual es la salida de mercadería.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESPALDO -->
+        <section class="service-block " id="respaldo">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Trayectoria</span>
+                    <h2 class="section-title">Experiencia que lo respalda</h2>
+                    <div class="underline-accent"></div>
+                </div>
+                <div class="proof-card" data-aos="fade-up">
+                    <div class="proof-main">
+                        <span class="proof-badge"><i class="fas fa-medal"></i> Respaldo en experiencia real</span>
+                        <h3>No es teoría: lo apliqué en operaciones reales</h3>
+                        <ul><li><i class="fas fa-circle-check"></i><span>Gestión de entre 120 y 400 despachos mensuales, cumpliendo entregas programadas (Directv / Redes Inteligentes S.A.S.).</span></li><li><i class="fas fa-circle-check"></i><span>Operaciones sostenidas en Atlántico, Bolívar, Sucre, Magdalena y Córdoba.</span></li><li><i class="fas fa-circle-check"></i><span>Experiencia previa en recepción, almacenamiento y control de inventarios en Amazona Center (Barranquilla).</span></li></ul>
+                    </div>
+                    <a href="../index.html#experiencia" class="proof-link">Ver mi trayectoria completa <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
         <!-- HERRAMIENTAS Y METODOLOGÍAS -->
-        <section class="service-block">
+        <section class="service-block" id="herramientas">
             <div class="container">
                 <div class="section-header-group">
                     <span class="section-subtitle">Herramientas</span>
@@ -345,6 +522,24 @@
             </div>
         </section>
 
+                <!-- FAQ -->
+        <section class="service-block " id="faq">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Preguntas frecuentes</span>
+                    <h2 class="section-title">Dudas habituales sobre este servicio</h2>
+                    <div class="underline-accent"></div>
+                </div>
+                <div class="sfaq-list">
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Qué significa OTIF?</span><i class="fas fa-plus"></i></summary><p>Son las siglas de On Time In Full: el porcentaje de pedidos entregados en la fecha comprometida y con la totalidad de lo pedido.</p></details>
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Cómo se reducen los errores de picking?</span><i class="fas fa-plus"></i></summary><p>Con ubicaciones claras, preparación ordenada por ruta, verificación antes de cerrar cada pedido y análisis de los errores que se repiten.</p></details>
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Trabajás con los transportistas?</span><i class="fas fa-plus"></i></summary><p>Sí. Coordino horarios de carga y descarga, documentación y novedades con choferes y empresas de transporte para que se cumpla lo acordado.</p></details>
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Qué se hace ante un faltante detectado en la recepción?</span><i class="fas fa-plus"></i></summary><p>Se documenta en el momento (remito, conteo, fotos si corresponde), se informa al proveedor o transportista y se registra para el reclamo. La idea es no aceptar mercadería sin dejar constancia.</p></details>
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Sirve para un depósito pequeño?</span><i class="fas fa-plus"></i></summary><p>Sí. El enfoque se adapta a la escala: lo importante es tener un flujo definido y medible, no un sistema grande.</p></details>
+                </div>
+            </div>
+        </section>
+
         <!-- CTA FINAL -->
         <section class="service-block">
             <div class="container">
@@ -353,16 +548,27 @@
                         <h3>¿Necesitás agilizar tus recepciones y despachos?</h3>
                         <p>Conversemos sobre cómo está tu flujo hoy y cómo puedo ayudarte a ordenarlo.</p>
                     </div>
-                    <a href="../index.html#contacto" class="btn-primary">
+                    <a href="../index.html?servicio=Recepci%C3%B3n%20y%20Despacho#contacto" class="btn-primary">
                         <i class="fas fa-envelope"></i> Escribime ahora
                     </a>
+                </div>
+
+                                <div class="rel-block">
+                    <h3 class="sub-h"><i class="fas fa-layer-group"></i> Otros servicios que pueden interesarte</h3>
+                    <div class="rel-grid">
+                    <a href="gestion-inventarios.html" class="rel-card"><span class="rel-ic"><i class="fas fa-barcode"></i></span><div><strong>Gestión de Inventarios</strong><small>Control de stock y trazabilidad</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    <a href="gestion-bodegas.html" class="rel-card"><span class="rel-ic"><i class="fas fa-warehouse"></i></span><div><strong>Gestión de Bodegas</strong><small>Layout, zonificación y espacio</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    <a href="control-operativo.html" class="rel-card"><span class="rel-ic"><i class="fas fa-clipboard-check"></i></span><div><strong>Control Operativo</strong><small>KPIs, turnos y equipos</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    <a href="optimizacion-procesos.html" class="rel-card"><span class="rel-ic"><i class="fas fa-arrows-spin"></i></span><div><strong>Optimización de Procesos</strong><small>Lean, SOP y mejora continua</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    <a href="apoyo-logistico.html" class="rel-card"><span class="rel-ic"><i class="fas fa-handshake-angle"></i></span><div><strong>Apoyo Logístico</strong><small>Contingencias y refuerzo en planta</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    </div>
                 </div>
 
                 <div class="other-services-nav">
                     <a href="gestion-inventarios.html" class="other-service-link">
                         <i class="fas fa-arrow-left"></i> Gestión de Inventarios
                     </a>
-                    <a href="../index.html#servicios" class="other-service-link next">
+                    <a href="gestion-bodegas.html" class="other-service-link next">
                         Gestión de Bodegas <i class="fas fa-arrow-right"></i>
                     </a>
                 </div>
@@ -467,5 +673,6 @@
     </aside>
 
 <script src="../script.js" defer></script>
+<script src="../servicio.js?v=1" defer></script>
 </body>
 </html>

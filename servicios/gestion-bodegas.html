@@ -17,7 +17,9 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="../style.css?v=10">
-    <link rel="stylesheet" href="../theme-logistica.css?v=10">
+    <link rel="stylesheet" href="../theme-logistica.css?v=12">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Gestión de Bodegas", "provider": {"@type": "Person", "name": "Miguel Carrasquilla", "jobTitle": "Especialista en Logística", "address": {"@type": "PostalAddress", "addressLocality": "Mendoza", "addressCountry": "AR"}}, "serviceType": "Logística", "areaServed": "Argentina"}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué es la zonificación ABC?", "acceptedAnswer": {"@type": "Answer", "text": "Es ubicar los productos según su rotación: los de mayor movimiento (A) cerca de las zonas de picking y despacho, y los de menor movimiento (C) en posiciones más alejadas."}}, {"@type": "Question", "name": "¿Hay que reubicar todo el depósito de golpe?", "acceptedAnswer": {"@type": "Answer", "text": "No. Se prioriza por rotación y se reubica por etapas, para no frenar la operación diaria."}}, {"@type": "Question", "name": "¿Cuánto espacio se puede ganar?", "acceptedAnswer": {"@type": "Answer", "text": "Depende de cada depósito. No prometo un porcentaje sin ver el layout y los datos; en el diagnóstico se estima el potencial real de mejora."}}, {"@type": "Question", "name": "¿Qué son FIFO y FEFO?", "acceptedAnswer": {"@type": "Answer", "text": "FIFO significa primero en entrar, primero en salir. FEFO significa primero en vencer, primero en salir, y se usa en productos con fecha de vencimiento."}}, {"@type": "Question", "name": "¿Sirve con estanterías convencionales?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. El diseño se adapta a la infraestructura existente: racks, estanterías o apilado en piso."}}]}</script>
 </head>
 <body>
 
@@ -113,7 +115,7 @@
                 </p>
 
                 <div class="service-hero-cta" data-aos="fade-up">
-                    <a href="../index.html#contacto" class="btn-primary">
+                    <a href="../index.html?servicio=Gesti%C3%B3n%20de%20Bodegas#contacto" class="btn-primary">
                         <i class="fas fa-envelope"></i> Contactar ahora
                     </a>
                     <a href="../index.html#servicios" class="btn-secondary">
@@ -138,8 +140,51 @@
             </div>
         </section>
 
+                <!-- ÍNDICE DE LA PÁGINA -->
+        <nav class="svc-toc" aria-label="Contenido de la página">
+            <div class="container svc-toc-inner">
+                <a href="#problemas" class="toc-chip">Problemas</a>
+                <a href="#alcance" class="toc-chip">Alcance</a>
+                <a href="#entregables" class="toc-chip">Entregables</a>
+                <a href="#metodologia" class="toc-chip">Método</a>
+                <a href="#antes-despues" class="toc-chip">Antes y después</a>
+                <a href="#kpis" class="toc-chip">Indicadores</a>
+                <a href="#faq" class="toc-chip">Preguntas</a>
+            </div>
+        </nav>
+
+        <!-- PROBLEMAS -->
+        <section class="service-block " id="problemas">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Cuándo lo necesitás</span>
+                    <h2 class="section-title">¿Te suena familiar?</h2>
+                    <div class="underline-accent"></div>
+                    <p class="section-intro-text">Estas son las situaciones más comunes que llevan a pedir este servicio, y cómo las resuelvo.</p>
+                </div>
+                <div class="pain-grid">
+                    <div class="pain-card" data-aos="fade-up">
+                        <div class="pain-problem"><i class="fas fa-up-down-left-right"></i><span class="pain-tag">Te pasa que…</span><h3>Recorridos largos para armar cada pedido</h3></div>
+                        <div class="pain-solution"><span class="pain-tag ok"><i class="fas fa-circle-check"></i> Cómo lo resuelvo</span><p>Layout y zonificación ABC que acercan al picking lo que más rota.</p></div>
+                    </div>
+                    <div class="pain-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="pain-problem"><i class="fas fa-cubes"></i><span class="pain-tag">Te pasa que…</span><h3>Espacio lleno, pero mal aprovechado</h3></div>
+                        <div class="pain-solution"><span class="pain-tag ok"><i class="fas fa-circle-check"></i> Cómo lo resuelvo</span><p>Mejor uso de la altura y el volumen disponibles, con estanterías ordenadas.</p></div>
+                    </div>
+                    <div class="pain-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="pain-problem"><i class="fas fa-location-crosshairs"></i><span class="pain-tag">Te pasa que…</span><h3>Productos que nadie encuentra</h3></div>
+                        <div class="pain-solution"><span class="pain-tag ok"><i class="fas fa-circle-check"></i> Cómo lo resuelvo</span><p>Ubicaciones codificadas (rack, columna y nivel) para guardar y buscar sin perder tiempo.</p></div>
+                    </div>
+                    <div class="pain-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="pain-problem"><i class="fas fa-triangle-exclamation"></i><span class="pain-tag">Te pasa que…</span><h3>Pasillos bloqueados y riesgos de seguridad</h3></div>
+                        <div class="pain-solution"><span class="pain-tag ok"><i class="fas fa-circle-check"></i> Cómo lo resuelvo</span><p>Circulación definida, señalización de zonas y buenas prácticas de apilamiento.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- QUÉ INCLUYE -->
-        <section class="service-block">
+        <section class="service-block" id="alcance">
             <div class="container">
                 <div class="section-header-group">
                     <span class="section-subtitle">Alcance</span>
@@ -202,8 +247,42 @@
             </div>
         </section>
 
+                <!-- ENTREGABLES -->
+        <section class="service-block " id="entregables">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Entregables</span>
+                    <h2 class="section-title">Qué te llevás al terminar</h2>
+                    <div class="underline-accent"></div>
+                    <p class="section-intro-text">Resultados concretos y tangibles, no solo recomendaciones.</p>
+                </div>
+                <div class="deliv-layout">
+                    <div class="deliv-col">
+                        <h3 class="sub-h"><i class="fas fa-box-open"></i> Lo que recibís</h3>
+                        <ol class="deliv-list">
+                        <li data-aos="fade-up"><span class="deliv-n">01</span><div><h3>Propuesta de layout</h3><p>Distribución de racks, pasillos y zonas de trabajo pensada para minimizar recorridos.</p></div></li>
+                        <li data-aos="fade-up" data-aos-delay="100"><span class="deliv-n">02</span><div><h3>Clasificación ABC por rotación</h3><p>Asignación de zonas según qué tanto se mueve cada producto.</p></div></li>
+                        <li data-aos="fade-up"><span class="deliv-n">03</span><div><h3>Sistema de ubicaciones</h3><p>Codificación clara de posiciones para guardar y encontrar cualquier ítem.</p></div></li>
+                        <li data-aos="fade-up" data-aos-delay="100"><span class="deliv-n">04</span><div><h3>Criterios FIFO / FEFO</h3><p>Reglas de rotación para los productos con riesgo de vencimiento o daño.</p></div></li>
+                        <li data-aos="fade-up"><span class="deliv-n">05</span><div><h3>Plan de señalización y circulación</h3><p>Pasillos, zonas y sentidos de circulación definidos.</p></div></li>
+                        <li data-aos="fade-up" data-aos-delay="100"><span class="deliv-n">06</span><div><h3>Guía de apilamiento seguro</h3><p>Buenas prácticas para almacenar con orden y seguridad.</p></div></li>
+                        </ol>
+                    </div>
+                    <aside class="aud-col" data-aos="fade-left">
+                        <h3 class="sub-h"><i class="fas fa-bullseye"></i> ¿Para quién es?</h3>
+                        <div class="aud-list">
+                        <div class="aud-card"><i class="fas fa-warehouse"></i><div><strong>Depósitos de alta densidad</strong><span>Donde cada posición cuenta.</span></div></div>
+                        <div class="aud-card"><i class="fas fa-seedling"></i><div><strong>Empresas en crecimiento</strong><span>Que se están quedando sin espacio.</span></div></div>
+                        <div class="aud-card"><i class="fas fa-cart-flatbed"></i><div><strong>Centros de distribución</strong><span>Con picking intensivo y muchos pedidos por día.</span></div></div>
+                        <div class="aud-card"><i class="fas fa-calendar-xmark"></i><div><strong>Depósitos con productos perecederos</strong><span>Donde la rotación evita pérdidas.</span></div></div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
         <!-- CÓMO TRABAJO -->
-        <section class="service-block">
+        <section class="service-block" id="metodologia">
             <div class="container">
                 <div class="section-header-group">
                     <span class="section-subtitle">Metodología</span>
@@ -289,8 +368,48 @@
             </div>
         </section>
 
+                <!-- ANTES-DESPUES -->
+        <section class="service-block " id="antes-despues">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Antes y después</span>
+                    <h2 class="section-title">El cambio que vas a notar</h2>
+                    <div class="underline-accent"></div>
+                    <p class="section-intro-text">Una comparación simple de cómo cambia la operación.</p>
+                </div>
+                <div class="cmp-wrap">
+                    <div class="cmp-head"><span class="bad">Sin este servicio</span><span class="good">Con este servicio</span></div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>Mercadería ubicada donde hubo lugar</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>Ubicada según rotación y tamaño</span></div>
+                    </div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>Operarios que recorren el depósito de punta a punta</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>Recorridos mínimos hacia las zonas de picking</span></div>
+                    </div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>Se piensa en ampliar la superficie para crecer</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>Más capacidad usando mejor la altura y el volumen</span></div>
+                    </div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>Vencimientos y daños por mala rotación</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>FIFO / FEFO aplicado a lo crítico</span></div>
+                    </div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>Pasillos improvisados</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>Circulación y zonas señalizadas</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- BENEFICIOS -->
-        <section class="service-block">
+        <section class="service-block" id="beneficios">
             <div class="container">
                 <div class="section-header-group text-center">
                     <span class="section-subtitle">Resultados</span>
@@ -320,8 +439,66 @@
             </div>
         </section>
 
+                <!-- KPIS -->
+        <section class="service-block " id="kpis">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Medición</span>
+                    <h2 class="section-title">Indicadores que seguimos</h2>
+                    <div class="underline-accent"></div>
+                    <p class="section-intro-text">Lo que no se mide no se mejora. Estos son los indicadores clave de este servicio y cómo se calculan.</p>
+                </div>
+                <div class="kpidef-grid">
+                    <div class="kpidef" data-aos="fade-up">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Utilización del espacio</h3></div>
+                        <code>Posiciones ocupadas ÷ posiciones disponibles × 100</code>
+                        <p>Qué tan bien se está usando la capacidad instalada.</p>
+                    </div>
+                    <div class="kpidef" data-aos="fade-up" data-aos-delay="100">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Productividad de picking</h3></div>
+                        <code>Líneas preparadas ÷ horas trabajadas</code>
+                        <p>Cuánto se arma por hora de trabajo.</p>
+                    </div>
+                    <div class="kpidef" data-aos="fade-up" data-aos-delay="200">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Tiempo de recorrido por pedido</h3></div>
+                        <code>Tiempo promedio de desplazamiento por pedido</code>
+                        <p>Cuánto se camina para armar cada pedido.</p>
+                    </div>
+                    <div class="kpidef" data-aos="fade-up">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Exactitud de ubicación</h3></div>
+                        <code>Ítems hallados en su ubicación ÷ ítems verificados × 100</code>
+                        <p>Qué tan confiable es el mapa del depósito.</p>
+                    </div>
+                    <div class="kpidef" data-aos="fade-up" data-aos-delay="100">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Rotación de inventario</h3></div>
+                        <code>Costo de ventas ÷ inventario promedio</code>
+                        <p>Qué productos se mueven rápido y cuáles quedan estancados.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESPALDO -->
+        <section class="service-block " id="respaldo">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Trayectoria</span>
+                    <h2 class="section-title">Experiencia que lo respalda</h2>
+                    <div class="underline-accent"></div>
+                </div>
+                <div class="proof-card" data-aos="fade-up">
+                    <div class="proof-main">
+                        <span class="proof-badge"><i class="fas fa-medal"></i> Respaldo en experiencia real</span>
+                        <h3>No es teoría: lo apliqué en operaciones reales</h3>
+                        <ul><li><i class="fas fa-circle-check"></i><span>Gestión de operaciones de almacenamiento en múltiples almacenes de cinco departamentos de Colombia (Directv / Redes Inteligentes S.A.S.).</span></li><li><i class="fas fa-circle-check"></i><span>Control y trazabilidad con reducción de incidencias de registro y codificación.</span></li><li><i class="fas fa-circle-check"></i><span>Almacenamiento estratégico y clasificación de productos para cumplir tiempos de despacho (Amazona Center, Barranquilla).</span></li></ul>
+                    </div>
+                    <a href="../index.html#experiencia" class="proof-link">Ver mi trayectoria completa <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
         <!-- HERRAMIENTAS Y METODOLOGÍAS -->
-        <section class="service-block">
+        <section class="service-block" id="herramientas">
             <div class="container">
                 <div class="section-header-group">
                     <span class="section-subtitle">Herramientas</span>
@@ -344,6 +521,24 @@
             </div>
         </section>
 
+                <!-- FAQ -->
+        <section class="service-block " id="faq">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Preguntas frecuentes</span>
+                    <h2 class="section-title">Dudas habituales sobre este servicio</h2>
+                    <div class="underline-accent"></div>
+                </div>
+                <div class="sfaq-list">
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Qué es la zonificación ABC?</span><i class="fas fa-plus"></i></summary><p>Es ubicar los productos según su rotación: los de mayor movimiento (A) cerca de las zonas de picking y despacho, y los de menor movimiento (C) en posiciones más alejadas.</p></details>
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Hay que reubicar todo el depósito de golpe?</span><i class="fas fa-plus"></i></summary><p>No. Se prioriza por rotación y se reubica por etapas, para no frenar la operación diaria.</p></details>
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Cuánto espacio se puede ganar?</span><i class="fas fa-plus"></i></summary><p>Depende de cada depósito. No prometo un porcentaje sin ver el layout y los datos; en el diagnóstico se estima el potencial real de mejora.</p></details>
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Qué son FIFO y FEFO?</span><i class="fas fa-plus"></i></summary><p>FIFO significa primero en entrar, primero en salir. FEFO significa primero en vencer, primero en salir, y se usa en productos con fecha de vencimiento.</p></details>
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Sirve con estanterías convencionales?</span><i class="fas fa-plus"></i></summary><p>Sí. El diseño se adapta a la infraestructura existente: racks, estanterías o apilado en piso.</p></details>
+                </div>
+            </div>
+        </section>
+
         <!-- CTA FINAL -->
         <section class="service-block">
             <div class="container">
@@ -352,16 +547,27 @@
                         <h3>¿Necesitás reordenar tu depósito?</h3>
                         <p>Conversemos sobre cómo aprovechar mejor el espacio y la rotación de tu mercadería.</p>
                     </div>
-                    <a href="../index.html#contacto" class="btn-primary">
+                    <a href="../index.html?servicio=Gesti%C3%B3n%20de%20Bodegas#contacto" class="btn-primary">
                         <i class="fas fa-envelope"></i> Escribime ahora
                     </a>
+                </div>
+
+                                <div class="rel-block">
+                    <h3 class="sub-h"><i class="fas fa-layer-group"></i> Otros servicios que pueden interesarte</h3>
+                    <div class="rel-grid">
+                    <a href="gestion-inventarios.html" class="rel-card"><span class="rel-ic"><i class="fas fa-barcode"></i></span><div><strong>Gestión de Inventarios</strong><small>Control de stock y trazabilidad</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    <a href="recepcion-despacho.html" class="rel-card"><span class="rel-ic"><i class="fas fa-truck-ramp-box"></i></span><div><strong>Recepción y Despacho</strong><small>Entradas, salidas y OTIF</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    <a href="control-operativo.html" class="rel-card"><span class="rel-ic"><i class="fas fa-clipboard-check"></i></span><div><strong>Control Operativo</strong><small>KPIs, turnos y equipos</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    <a href="optimizacion-procesos.html" class="rel-card"><span class="rel-ic"><i class="fas fa-arrows-spin"></i></span><div><strong>Optimización de Procesos</strong><small>Lean, SOP y mejora continua</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    <a href="apoyo-logistico.html" class="rel-card"><span class="rel-ic"><i class="fas fa-handshake-angle"></i></span><div><strong>Apoyo Logístico</strong><small>Contingencias y refuerzo en planta</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    </div>
                 </div>
 
                 <div class="other-services-nav">
                     <a href="recepcion-despacho.html" class="other-service-link">
                         <i class="fas fa-arrow-left"></i> Recepción y Despacho
                     </a>
-                    <a href="../index.html#servicios" class="other-service-link next">
+                    <a href="control-operativo.html" class="other-service-link next">
                         Control Operativo <i class="fas fa-arrow-right"></i>
                     </a>
                 </div>
@@ -466,5 +672,6 @@
     </aside>
 
 <script src="../script.js" defer></script>
+<script src="../servicio.js?v=1" defer></script>
 </body>
 </html>

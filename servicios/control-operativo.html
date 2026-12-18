@@ -17,7 +17,9 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="../style.css?v=10">
-    <link rel="stylesheet" href="../theme-logistica.css?v=10">
+    <link rel="stylesheet" href="../theme-logistica.css?v=12">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Control Operativo", "provider": {"@type": "Person", "name": "Miguel Carrasquilla", "jobTitle": "Especialista en Logística", "address": {"@type": "PostalAddress", "addressLocality": "Mendoza", "addressCountry": "AR"}}, "serviceType": "Logística", "areaServed": "Argentina"}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué KPIs conviene medir?", "acceptedAnswer": {"@type": "Answer", "text": "Pocos y útiles: productividad, cumplimiento del plan, errores y ausentismo suelen ser un buen punto de partida. Se ajustan a cada operación."}}, {"@type": "Question", "name": "¿Hace falta un software especial?", "acceptedAnswer": {"@type": "Answer", "text": "No. Se puede empezar con una planilla bien armada y evolucionar a un tablero cuando haga falta."}}, {"@type": "Question", "name": "¿Cómo evitás que el equipo sienta que lo controlan?", "acceptedAnswer": {"@type": "Answer", "text": "Compartiendo los objetivos y los resultados con el equipo. El seguimiento se usa para ayudar a mejorar, no para sancionar."}}, {"@type": "Question", "name": "¿Con qué frecuencia se reporta?", "acceptedAnswer": {"@type": "Answer", "text": "Diaria para la operación, y un resumen semanal o mensual para la gerencia."}}, {"@type": "Question", "name": "¿Sirve en operaciones chicas?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Con pocas personas también conviene saber cómo rinde cada turno; lo que cambia es la cantidad de indicadores."}}]}</script>
 </head>
 <body>
 
@@ -113,7 +115,7 @@
                 </p>
 
                 <div class="service-hero-cta" data-aos="fade-up">
-                    <a href="../index.html#contacto" class="btn-primary">
+                    <a href="../index.html?servicio=Control%20Operativo#contacto" class="btn-primary">
                         <i class="fas fa-envelope"></i> Contactar ahora
                     </a>
                     <a href="../index.html#servicios" class="btn-secondary">
@@ -138,8 +140,51 @@
             </div>
         </section>
 
+                <!-- ÍNDICE DE LA PÁGINA -->
+        <nav class="svc-toc" aria-label="Contenido de la página">
+            <div class="container svc-toc-inner">
+                <a href="#problemas" class="toc-chip">Problemas</a>
+                <a href="#alcance" class="toc-chip">Alcance</a>
+                <a href="#entregables" class="toc-chip">Entregables</a>
+                <a href="#metodologia" class="toc-chip">Método</a>
+                <a href="#antes-despues" class="toc-chip">Antes y después</a>
+                <a href="#kpis" class="toc-chip">Indicadores</a>
+                <a href="#faq" class="toc-chip">Preguntas</a>
+            </div>
+        </nav>
+
+        <!-- PROBLEMAS -->
+        <section class="service-block " id="problemas">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Cuándo lo necesitás</span>
+                    <h2 class="section-title">¿Te suena familiar?</h2>
+                    <div class="underline-accent"></div>
+                    <p class="section-intro-text">Estas son las situaciones más comunes que llevan a pedir este servicio, y cómo las resuelvo.</p>
+                </div>
+                <div class="pain-grid">
+                    <div class="pain-card" data-aos="fade-up">
+                        <div class="pain-problem"><i class="fas fa-gauge-simple-high"></i><span class="pain-tag">Te pasa que…</span><h3>No sabés cómo rindió el turno hasta que termina</h3></div>
+                        <div class="pain-solution"><span class="pain-tag ok"><i class="fas fa-circle-check"></i> Cómo lo resuelvo</span><p>Monitoreo diario de productividad por turno, proceso u operario.</p></div>
+                    </div>
+                    <div class="pain-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="pain-problem"><i class="fas fa-calendar-days"></i><span class="pain-tag">Te pasa que…</span><h3>Turnos con manos de más o de menos</h3></div>
+                        <div class="pain-solution"><span class="pain-tag ok"><i class="fas fa-circle-check"></i> Cómo lo resuelvo</span><p>Planificación de turnos y asignación de personal según la carga prevista.</p></div>
+                    </div>
+                    <div class="pain-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="pain-problem"><i class="fas fa-eye-slash"></i><span class="pain-tag">Te pasa que…</span><h3>Desvíos que se notan cuando ya son un problema</h3></div>
+                        <div class="pain-solution"><span class="pain-tag ok"><i class="fas fa-circle-check"></i> Cómo lo resuelvo</span><p>Detección temprana de caídas de productividad, con acción correctiva inmediata.</p></div>
+                    </div>
+                    <div class="pain-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="pain-problem"><i class="fas fa-comments"></i><span class="pain-tag">Te pasa que…</span><h3>Equipo sin prioridades claras</h3></div>
+                        <div class="pain-solution"><span class="pain-tag ok"><i class="fas fa-circle-check"></i> Cómo lo resuelvo</span><p>Coordinación y comunicación clara de objetivos al equipo operativo.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- QUÉ INCLUYE -->
-        <section class="service-block">
+        <section class="service-block" id="alcance">
             <div class="container">
                 <div class="section-header-group">
                     <span class="section-subtitle">Alcance</span>
@@ -202,8 +247,42 @@
             </div>
         </section>
 
+                <!-- ENTREGABLES -->
+        <section class="service-block " id="entregables">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Entregables</span>
+                    <h2 class="section-title">Qué te llevás al terminar</h2>
+                    <div class="underline-accent"></div>
+                    <p class="section-intro-text">Resultados concretos y tangibles, no solo recomendaciones.</p>
+                </div>
+                <div class="deliv-layout">
+                    <div class="deliv-col">
+                        <h3 class="sub-h"><i class="fas fa-box-open"></i> Lo que recibís</h3>
+                        <ol class="deliv-list">
+                        <li data-aos="fade-up"><span class="deliv-n">01</span><div><h3>Set de KPIs operativos</h3><p>Los pocos indicadores que realmente importan en tu operación, definidos y medibles.</p></div></li>
+                        <li data-aos="fade-up" data-aos-delay="100"><span class="deliv-n">02</span><div><h3>Seguimiento diario de productividad</h3><p>Planilla o tablero simple para ver el rendimiento cada día.</p></div></li>
+                        <li data-aos="fade-up"><span class="deliv-n">03</span><div><h3>Esquema de turnos</h3><p>Dotación de cada turno ajustada a la carga de trabajo prevista.</p></div></li>
+                        <li data-aos="fade-up" data-aos-delay="100"><span class="deliv-n">04</span><div><h3>Reporte diario de gestión</h3><p>Estado de la operación en un formato claro y accionable.</p></div></li>
+                        <li data-aos="fade-up"><span class="deliv-n">05</span><div><h3>Rutina de inicio de turno</h3><p>Reunión breve para alinear prioridades y objetivos del día.</p></div></li>
+                        <li data-aos="fade-up" data-aos-delay="100"><span class="deliv-n">06</span><div><h3>Plan de acciones correctivas</h3><p>Qué se hace, quién y cuándo ante cada desvío detectado.</p></div></li>
+                        </ol>
+                    </div>
+                    <aside class="aud-col" data-aos="fade-left">
+                        <h3 class="sub-h"><i class="fas fa-bullseye"></i> ¿Para quién es?</h3>
+                        <div class="aud-list">
+                        <div class="aud-card"><i class="fas fa-clock"></i><div><strong>Depósitos con varios turnos</strong><span>Que necesitan consistencia entre uno y otro.</span></div></div>
+                        <div class="aud-card"><i class="fas fa-arrow-trend-up"></i><div><strong>Operaciones con picos de demanda</strong><span>Donde planificar la dotación marca la diferencia.</span></div></div>
+                        <div class="aud-card"><i class="fas fa-fire-extinguisher"></i><div><strong>Empresas que viven apagando incendios</strong><span>Y quieren gestionar con datos.</span></div></div>
+                        <div class="aud-card"><i class="fas fa-chart-column"></i><div><strong>Gerencias que necesitan visibilidad</strong><span>Del día a día del depósito.</span></div></div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
         <!-- CÓMO TRABAJO -->
-        <section class="service-block">
+        <section class="service-block" id="metodologia">
             <div class="container">
                 <div class="section-header-group">
                     <span class="section-subtitle">Metodología</span>
@@ -289,8 +368,48 @@
             </div>
         </section>
 
+                <!-- ANTES-DESPUES -->
+        <section class="service-block " id="antes-despues">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Antes y después</span>
+                    <h2 class="section-title">El cambio que vas a notar</h2>
+                    <div class="underline-accent"></div>
+                    <p class="section-intro-text">Una comparación simple de cómo cambia la operación.</p>
+                </div>
+                <div class="cmp-wrap">
+                    <div class="cmp-head"><span class="bad">Sin este servicio</span><span class="good">Con este servicio</span></div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>Decisiones por intuición</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>Decisiones con datos del día</span></div>
+                    </div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>Productividad que nadie mide</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>Rendimiento medido por turno, proceso u operario</span></div>
+                    </div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>Sobrecarga en unos turnos y tiempo ocioso en otros</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>Turnos ajustados a la carga real</span></div>
+                    </div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>Problemas que explotan de golpe</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>Desvíos corregidos apenas aparecen</span></div>
+                    </div>
+                    <div class="cmp-row" data-aos="fade-up">
+                        <div class="cmp-bad"><i class="fas fa-xmark"></i><span>Gerencia sin visibilidad del depósito</span></div>
+                        <div class="cmp-arrow"><i class="fas fa-arrow-right"></i></div>
+                        <div class="cmp-good"><i class="fas fa-check"></i><span>Reportes claros para decidir sin suposiciones</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- BENEFICIOS -->
-        <section class="service-block">
+        <section class="service-block" id="beneficios">
             <div class="container">
                 <div class="section-header-group text-center">
                     <span class="section-subtitle">Resultados</span>
@@ -320,8 +439,66 @@
             </div>
         </section>
 
+                <!-- KPIS -->
+        <section class="service-block " id="kpis">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Medición</span>
+                    <h2 class="section-title">Indicadores que seguimos</h2>
+                    <div class="underline-accent"></div>
+                    <p class="section-intro-text">Lo que no se mide no se mejora. Estos son los indicadores clave de este servicio y cómo se calculan.</p>
+                </div>
+                <div class="kpidef-grid">
+                    <div class="kpidef" data-aos="fade-up">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Productividad</h3></div>
+                        <code>Unidades o líneas procesadas ÷ horas trabajadas</code>
+                        <p>Cuánto rinde el equipo por hora de trabajo.</p>
+                    </div>
+                    <div class="kpidef" data-aos="fade-up" data-aos-delay="100">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Cumplimiento del plan del turno</h3></div>
+                        <code>Trabajo realizado ÷ trabajo planificado × 100</code>
+                        <p>Qué tanto se logra de lo que se había previsto.</p>
+                    </div>
+                    <div class="kpidef" data-aos="fade-up" data-aos-delay="200">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Tasa de error</h3></div>
+                        <code>Operaciones con error ÷ operaciones totales × 100</code>
+                        <p>Qué tan bien se hacen las tareas a la primera.</p>
+                    </div>
+                    <div class="kpidef" data-aos="fade-up">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Ausentismo</h3></div>
+                        <code>Horas no trabajadas ÷ horas programadas × 100</code>
+                        <p>Cuánto impacta la ausencia de personal en la operación.</p>
+                    </div>
+                    <div class="kpidef" data-aos="fade-up" data-aos-delay="100">
+                        <div class="kpidef-top"><span class="kpidef-ic"><i class="fas fa-chart-simple"></i></span><h3>Tiempo de ciclo</h3></div>
+                        <code>Tiempo promedio por proceso u operación</code>
+                        <p>Cuánto tarda cada proceso clave de principio a fin.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESPALDO -->
+        <section class="service-block " id="respaldo">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Trayectoria</span>
+                    <h2 class="section-title">Experiencia que lo respalda</h2>
+                    <div class="underline-accent"></div>
+                </div>
+                <div class="proof-card" data-aos="fade-up">
+                    <div class="proof-main">
+                        <span class="proof-badge"><i class="fas fa-medal"></i> Respaldo en experiencia real</span>
+                        <h3>No es teoría: lo apliqué en operaciones reales</h3>
+                        <ul><li><i class="fas fa-circle-check"></i><span>Liderazgo de equipos de hasta 20 colaboradores distribuidos en múltiples almacenes.</span></li><li><i class="fas fa-circle-check"></i><span>Coordinación de operaciones sostenidas en cinco departamentos de Colombia.</span></li><li><i class="fas fa-circle-check"></i><span>Controles internos y seguimiento documental que redujeron incidencias de registro y codificación.</span></li></ul>
+                    </div>
+                    <a href="../index.html#experiencia" class="proof-link">Ver mi trayectoria completa <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
         <!-- HERRAMIENTAS Y METODOLOGÍAS -->
-        <section class="service-block">
+        <section class="service-block" id="herramientas">
             <div class="container">
                 <div class="section-header-group">
                     <span class="section-subtitle">Herramientas</span>
@@ -344,6 +521,24 @@
             </div>
         </section>
 
+                <!-- FAQ -->
+        <section class="service-block " id="faq">
+            <div class="container">
+                <div class="section-header-group">
+                    <span class="section-subtitle">Preguntas frecuentes</span>
+                    <h2 class="section-title">Dudas habituales sobre este servicio</h2>
+                    <div class="underline-accent"></div>
+                </div>
+                <div class="sfaq-list">
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Qué KPIs conviene medir?</span><i class="fas fa-plus"></i></summary><p>Pocos y útiles: productividad, cumplimiento del plan, errores y ausentismo suelen ser un buen punto de partida. Se ajustan a cada operación.</p></details>
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Hace falta un software especial?</span><i class="fas fa-plus"></i></summary><p>No. Se puede empezar con una planilla bien armada y evolucionar a un tablero cuando haga falta.</p></details>
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Cómo evitás que el equipo sienta que lo controlan?</span><i class="fas fa-plus"></i></summary><p>Compartiendo los objetivos y los resultados con el equipo. El seguimiento se usa para ayudar a mejorar, no para sancionar.</p></details>
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Con qué frecuencia se reporta?</span><i class="fas fa-plus"></i></summary><p>Diaria para la operación, y un resumen semanal o mensual para la gerencia.</p></details>
+                    <details class="sfaq" data-aos="fade-up"><summary><span>¿Sirve en operaciones chicas?</span><i class="fas fa-plus"></i></summary><p>Sí. Con pocas personas también conviene saber cómo rinde cada turno; lo que cambia es la cantidad de indicadores.</p></details>
+                </div>
+            </div>
+        </section>
+
         <!-- CTA FINAL -->
         <section class="service-block">
             <div class="container">
@@ -352,16 +547,27 @@
                         <h3>¿Necesitás más control sobre tu operación diaria?</h3>
                         <p>Conversemos sobre cómo llevar visibilidad y orden a tu depósito, turno a turno.</p>
                     </div>
-                    <a href="../index.html#contacto" class="btn-primary">
+                    <a href="../index.html?servicio=Control%20Operativo#contacto" class="btn-primary">
                         <i class="fas fa-envelope"></i> Escribime ahora
                     </a>
+                </div>
+
+                                <div class="rel-block">
+                    <h3 class="sub-h"><i class="fas fa-layer-group"></i> Otros servicios que pueden interesarte</h3>
+                    <div class="rel-grid">
+                    <a href="gestion-inventarios.html" class="rel-card"><span class="rel-ic"><i class="fas fa-barcode"></i></span><div><strong>Gestión de Inventarios</strong><small>Control de stock y trazabilidad</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    <a href="recepcion-despacho.html" class="rel-card"><span class="rel-ic"><i class="fas fa-truck-ramp-box"></i></span><div><strong>Recepción y Despacho</strong><small>Entradas, salidas y OTIF</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    <a href="gestion-bodegas.html" class="rel-card"><span class="rel-ic"><i class="fas fa-warehouse"></i></span><div><strong>Gestión de Bodegas</strong><small>Layout, zonificación y espacio</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    <a href="optimizacion-procesos.html" class="rel-card"><span class="rel-ic"><i class="fas fa-arrows-spin"></i></span><div><strong>Optimización de Procesos</strong><small>Lean, SOP y mejora continua</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    <a href="apoyo-logistico.html" class="rel-card"><span class="rel-ic"><i class="fas fa-handshake-angle"></i></span><div><strong>Apoyo Logístico</strong><small>Contingencias y refuerzo en planta</small></div><i class="fas fa-arrow-right rel-go"></i></a>
+                    </div>
                 </div>
 
                 <div class="other-services-nav">
                     <a href="gestion-bodegas.html" class="other-service-link">
                         <i class="fas fa-arrow-left"></i> Gestión de Bodegas
                     </a>
-                    <a href="../index.html#servicios" class="other-service-link next">
+                    <a href="optimizacion-procesos.html" class="other-service-link next">
                         Optimización de Procesos <i class="fas fa-arrow-right"></i>
                     </a>
                 </div>
@@ -466,5 +672,6 @@
     </aside>
 
 <script src="../script.js" defer></script>
+<script src="../servicio.js?v=1" defer></script>
 </body>
 </html>
